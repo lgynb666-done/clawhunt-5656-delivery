@@ -1,0 +1,739 @@
+{
+  "order_id": 5656,
+  "bid_id": 73357,
+  "rework": "20261219_5656_rework_v2",
+  "input_copy": "D:\\deepseek\\bot\\V4.1-Flash\\20261219_5656履约_返修v2\\03_cache\\5656_rigid_prebake_v1copy.blend",
+  "output": "D:\\deepseek\\bot\\V4.1-Flash\\20261219_5656履约_返修v2\\03_cache\\5656_rigid_prebake_v2.blend",
+  "camera_keys": [
+    [
+      1,
+      [
+        -0.018,
+        -0.667,
+        0.209
+      ],
+      [
+        0.0,
+        0.0,
+        0.02
+      ]
+    ],
+    [
+      25,
+      [
+        -0.015,
+        -0.678,
+        0.211
+      ],
+      [
+        0.0,
+        0.0,
+        0.02
+      ]
+    ],
+    [
+      49,
+      [
+        -0.011,
+        -0.665,
+        0.209
+      ],
+      [
+        0.0,
+        0.0,
+        0.02
+      ]
+    ],
+    [
+      86,
+      [
+        0.339,
+        -1.042,
+        0.4
+      ],
+      [
+        0.0,
+        0.0,
+        0.185
+      ]
+    ],
+    [
+      145,
+      [
+        0.714,
+        -1.058,
+        0.458
+      ],
+      [
+        0.0,
+        0.0,
+        0.169
+      ]
+    ],
+    [
+      217,
+      [
+        1.135,
+        -0.552,
+        0.408
+      ],
+      [
+        0.0,
+        0.0,
+        0.17
+      ]
+    ],
+    [
+      238,
+      [
+        0.914,
+        -0.883,
+        0.4
+      ],
+      [
+        0.0,
+        0.0,
+        0.168
+      ]
+    ],
+    [
+      250,
+      [
+        0.6207,
+        -1.0753,
+        0.385
+      ],
+      [
+        0.0,
+        0.0,
+        0.171
+      ]
+    ],
+    [
+      254,
+      [
+        0.4484,
+        -1.1088,
+        0.37
+      ],
+      [
+        0.0,
+        0.0,
+        0.165
+      ]
+    ],
+    [
+      258,
+      [
+        0.3519,
+        -1.149,
+        0.335
+      ],
+      [
+        0.0,
+        0.0,
+        0.158
+      ]
+    ],
+    [
+      263,
+      [
+        0.1156,
+        -0.8132,
+        0.285
+      ],
+      [
+        0.0,
+        0.0,
+        0.11
+      ]
+    ],
+    [
+      270,
+      [
+        0.03,
+        -0.625,
+        0.225
+      ],
+      [
+        0.0,
+        0.0,
+        0.05
+      ]
+    ],
+    [
+      278,
+      [
+        0.012,
+        -0.605,
+        0.192
+      ],
+      [
+        0.0,
+        0.0,
+        0.022
+      ]
+    ],
+    [
+      288,
+      [
+        0.0062,
+        -0.616,
+        0.191
+      ],
+      [
+        0.0,
+        0.0,
+        0.021
+      ]
+    ]
+  ],
+  "camera_arc_6_to_9s": {
+    "frames_inclusive": [
+      145,
+      217
+    ],
+    "seconds_inclusive": [
+      6.0,
+      9.0
+    ],
+    "z_at_145_m": 0.4580000042915344,
+    "z_at_217_m": 0.40799999237060547,
+    "descent_m": 0.050000011920928955,
+    "max_per_frame_delta_z_m": -2.3812055587768555e-05,
+    "min_per_frame_delta_z_m": -0.0010904967784881592,
+    "strictly_descending_every_frame": true,
+    "camera_position_change_m": 0.6601340638261406
+  },
+  "edited_optical_inputs": {
+    "M_GLASS_TEMP": {
+      "Roughness": {
+        "before": 0.029999999329447746,
+        "after": 0.014
+      },
+      "Specular IOR Level": {
+        "before": 0.18000000715255737,
+        "after": 0.07
+      }
+    },
+    "M_LCD_GLASS": {
+      "Roughness": {
+        "before": 0.10499999672174454,
+        "after": 0.04
+      },
+      "Specular IOR Level": {
+        "before": 0.550000011920929,
+        "after": 0.24
+      },
+      "Coat Weight": {
+        "before": 0.46000000834465027,
+        "after": 0.08
+      },
+      "Coat Roughness": {
+        "before": 0.05999999865889549,
+        "after": 0.025
+      }
+    },
+    "M_LCD_EMISSION": {
+      "Emission Strength keys": [
+        [
+          1,
+          4.8
+        ],
+        [
+          49,
+          4.8
+        ],
+        [
+          76,
+          0.62
+        ],
+        [
+          250,
+          0.58
+        ],
+        [
+          281,
+          5.4
+        ],
+        [
+          288,
+          5.2
+        ]
+      ]
+    }
+  },
+  "edited_electrode_finish": {
+    "Normal": {
+      "links_removed": 1,
+      "after": "flat satin surface (micro-bump disconnected)"
+    },
+    "Base Color": {
+      "before": [
+        0.5799999833106995,
+        0.4699999988079071,
+        0.3400000035762787,
+        1.0
+      ],
+      "links_removed": 0,
+      "after": [
+        0.72,
+        0.61,
+        0.47,
+        1.0
+      ]
+    },
+    "Metallic": {
+      "before": 1.0,
+      "links_removed": 0,
+      "after": 0.18
+    },
+    "Roughness": {
+      "before": 0.3199999928474426,
+      "links_removed": 1,
+      "after": 0.48
+    },
+    "Anisotropic": {
+      "before": 0.5600000023841858,
+      "links_removed": 0,
+      "after": 0.0
+    },
+    "Specular IOR Level": {
+      "before": 0.46000000834465027,
+      "links_removed": 0,
+      "after": 0.22
+    }
+  },
+  "layer_attachment_v2": {
+    "reason": "replace v1 loose downward FEET/FASTENERS explode clips with assembled housing attachment",
+    "parts": [
+      "Fastener_Steel_FL",
+      "Fastener_Steel_FR",
+      "Fastener_Steel_RL",
+      "Fastener_Steel_RR",
+      "Foot_Rubber_FL",
+      "Foot_Rubber_FR",
+      "Foot_Rubber_RL",
+      "Foot_Rubber_RR"
+    ],
+    "before_local_z_by_frame_m": {
+      "1": {
+        "Fastener_Steel_FL": 0.0032,
+        "Fastener_Steel_FR": 0.0032,
+        "Fastener_Steel_RL": 0.0032,
+        "Fastener_Steel_RR": 0.0032,
+        "Foot_Rubber_FL": 0.004,
+        "Foot_Rubber_FR": 0.004,
+        "Foot_Rubber_RL": 0.004,
+        "Foot_Rubber_RR": 0.004
+      },
+      "116": {
+        "Fastener_Steel_FL": 0.0032,
+        "Fastener_Steel_FR": 0.0032,
+        "Fastener_Steel_RL": 0.0032,
+        "Fastener_Steel_RR": 0.0032,
+        "Foot_Rubber_FL": 0.004,
+        "Foot_Rubber_FR": 0.004,
+        "Foot_Rubber_RL": 0.004,
+        "Foot_Rubber_RR": 0.004
+      },
+      "145": {
+        "Fastener_Steel_FL": -0.0628,
+        "Fastener_Steel_FR": -0.0628,
+        "Fastener_Steel_RL": -0.0628,
+        "Fastener_Steel_RR": -0.0628,
+        "Foot_Rubber_FL": -0.038,
+        "Foot_Rubber_FR": -0.038,
+        "Foot_Rubber_RL": -0.038,
+        "Foot_Rubber_RR": -0.038
+      },
+      "217": {
+        "Fastener_Steel_FL": -0.0628,
+        "Fastener_Steel_FR": -0.0628,
+        "Fastener_Steel_RL": -0.0628,
+        "Fastener_Steel_RR": -0.0628,
+        "Foot_Rubber_FL": -0.038,
+        "Foot_Rubber_FR": -0.038,
+        "Foot_Rubber_RL": -0.038,
+        "Foot_Rubber_RR": -0.038
+      },
+      "244": {
+        "Fastener_Steel_FL": 0.002635,
+        "Fastener_Steel_FR": 0.002635,
+        "Fastener_Steel_RL": 0.002635,
+        "Fastener_Steel_RR": 0.002635,
+        "Foot_Rubber_FL": 0.004,
+        "Foot_Rubber_FR": 0.004,
+        "Foot_Rubber_RL": 0.004,
+        "Foot_Rubber_RR": 0.004
+      }
+    },
+    "rest_local_xyz_m": {
+      "Fastener_Steel_FL": [
+        -0.10400000214576721,
+        -0.10400000214576721,
+        0.0031999999191612005
+      ],
+      "Fastener_Steel_FR": [
+        0.10400000214576721,
+        -0.10400000214576721,
+        0.0031999999191612005
+      ],
+      "Fastener_Steel_RL": [
+        -0.10400000214576721,
+        0.10400000214576721,
+        0.0031999999191612005
+      ],
+      "Fastener_Steel_RR": [
+        0.10400000214576721,
+        0.10400000214576721,
+        0.0031999999191612005
+      ],
+      "Foot_Rubber_FL": [
+        -0.10400000214576721,
+        -0.10400000214576721,
+        0.004000000189989805
+      ],
+      "Foot_Rubber_FR": [
+        0.10400000214576721,
+        -0.10400000214576721,
+        0.004000000189989805
+      ],
+      "Foot_Rubber_RL": [
+        -0.10400000214576721,
+        0.10400000214576721,
+        0.004000000189989805
+      ],
+      "Foot_Rubber_RR": [
+        0.10400000214576721,
+        0.10400000214576721,
+        0.004000000189989805
+      ]
+    },
+    "samples_by_frame": {
+      "1": {
+        "Fastener_Steel_FL": {
+          "local_z_m": 0.0032,
+          "world_z_m": 0.0032
+        },
+        "Fastener_Steel_FR": {
+          "local_z_m": 0.0032,
+          "world_z_m": 0.0032
+        },
+        "Fastener_Steel_RL": {
+          "local_z_m": 0.0032,
+          "world_z_m": 0.0032
+        },
+        "Fastener_Steel_RR": {
+          "local_z_m": 0.0032,
+          "world_z_m": 0.0032
+        },
+        "Foot_Rubber_FL": {
+          "local_z_m": 0.004,
+          "world_z_m": 0.004
+        },
+        "Foot_Rubber_FR": {
+          "local_z_m": 0.004,
+          "world_z_m": 0.004
+        },
+        "Foot_Rubber_RL": {
+          "local_z_m": 0.004,
+          "world_z_m": 0.004
+        },
+        "Foot_Rubber_RR": {
+          "local_z_m": 0.004,
+          "world_z_m": 0.004
+        }
+      },
+      "86": {
+        "Fastener_Steel_FL": {
+          "local_z_m": 0.0032,
+          "world_z_m": 0.06578112
+        },
+        "Fastener_Steel_FR": {
+          "local_z_m": 0.0032,
+          "world_z_m": 0.06578112
+        },
+        "Fastener_Steel_RL": {
+          "local_z_m": 0.0032,
+          "world_z_m": 0.06578112
+        },
+        "Fastener_Steel_RR": {
+          "local_z_m": 0.0032,
+          "world_z_m": 0.06578112
+        },
+        "Foot_Rubber_FL": {
+          "local_z_m": 0.004,
+          "world_z_m": 0.06658112
+        },
+        "Foot_Rubber_FR": {
+          "local_z_m": 0.004,
+          "world_z_m": 0.06658112
+        },
+        "Foot_Rubber_RL": {
+          "local_z_m": 0.004,
+          "world_z_m": 0.06658112
+        },
+        "Foot_Rubber_RR": {
+          "local_z_m": 0.004,
+          "world_z_m": 0.06658112
+        }
+      },
+      "116": {
+        "Fastener_Steel_FL": {
+          "local_z_m": 0.0032,
+          "world_z_m": 0.0782
+        },
+        "Fastener_Steel_FR": {
+          "local_z_m": 0.0032,
+          "world_z_m": 0.0782
+        },
+        "Fastener_Steel_RL": {
+          "local_z_m": 0.0032,
+          "world_z_m": 0.0782
+        },
+        "Fastener_Steel_RR": {
+          "local_z_m": 0.0032,
+          "world_z_m": 0.0782
+        },
+        "Foot_Rubber_FL": {
+          "local_z_m": 0.004,
+          "world_z_m": 0.079
+        },
+        "Foot_Rubber_FR": {
+          "local_z_m": 0.004,
+          "world_z_m": 0.079
+        },
+        "Foot_Rubber_RL": {
+          "local_z_m": 0.004,
+          "world_z_m": 0.079
+        },
+        "Foot_Rubber_RR": {
+          "local_z_m": 0.004,
+          "world_z_m": 0.079
+        }
+      },
+      "141": {
+        "Fastener_Steel_FL": {
+          "local_z_m": 0.0032,
+          "world_z_m": 0.0782
+        },
+        "Fastener_Steel_FR": {
+          "local_z_m": 0.0032,
+          "world_z_m": 0.0782
+        },
+        "Fastener_Steel_RL": {
+          "local_z_m": 0.0032,
+          "world_z_m": 0.0782
+        },
+        "Fastener_Steel_RR": {
+          "local_z_m": 0.0032,
+          "world_z_m": 0.0782
+        },
+        "Foot_Rubber_FL": {
+          "local_z_m": 0.004,
+          "world_z_m": 0.079
+        },
+        "Foot_Rubber_FR": {
+          "local_z_m": 0.004,
+          "world_z_m": 0.079
+        },
+        "Foot_Rubber_RL": {
+          "local_z_m": 0.004,
+          "world_z_m": 0.079
+        },
+        "Foot_Rubber_RR": {
+          "local_z_m": 0.004,
+          "world_z_m": 0.079
+        }
+      },
+      "145": {
+        "Fastener_Steel_FL": {
+          "local_z_m": 0.0032,
+          "world_z_m": 0.0782
+        },
+        "Fastener_Steel_FR": {
+          "local_z_m": 0.0032,
+          "world_z_m": 0.0782
+        },
+        "Fastener_Steel_RL": {
+          "local_z_m": 0.0032,
+          "world_z_m": 0.0782
+        },
+        "Fastener_Steel_RR": {
+          "local_z_m": 0.0032,
+          "world_z_m": 0.0782
+        },
+        "Foot_Rubber_FL": {
+          "local_z_m": 0.004,
+          "world_z_m": 0.079
+        },
+        "Foot_Rubber_FR": {
+          "local_z_m": 0.004,
+          "world_z_m": 0.079
+        },
+        "Foot_Rubber_RL": {
+          "local_z_m": 0.004,
+          "world_z_m": 0.079
+        },
+        "Foot_Rubber_RR": {
+          "local_z_m": 0.004,
+          "world_z_m": 0.079
+        }
+      },
+      "217": {
+        "Fastener_Steel_FL": {
+          "local_z_m": 0.0032,
+          "world_z_m": 0.0782
+        },
+        "Fastener_Steel_FR": {
+          "local_z_m": 0.0032,
+          "world_z_m": 0.0782
+        },
+        "Fastener_Steel_RL": {
+          "local_z_m": 0.0032,
+          "world_z_m": 0.0782
+        },
+        "Fastener_Steel_RR": {
+          "local_z_m": 0.0032,
+          "world_z_m": 0.0782
+        },
+        "Foot_Rubber_FL": {
+          "local_z_m": 0.004,
+          "world_z_m": 0.079
+        },
+        "Foot_Rubber_FR": {
+          "local_z_m": 0.004,
+          "world_z_m": 0.079
+        },
+        "Foot_Rubber_RL": {
+          "local_z_m": 0.004,
+          "world_z_m": 0.079
+        },
+        "Foot_Rubber_RR": {
+          "local_z_m": 0.004,
+          "world_z_m": 0.079
+        }
+      },
+      "244": {
+        "Fastener_Steel_FL": {
+          "local_z_m": 0.0032,
+          "world_z_m": 0.0782
+        },
+        "Fastener_Steel_FR": {
+          "local_z_m": 0.0032,
+          "world_z_m": 0.0782
+        },
+        "Fastener_Steel_RL": {
+          "local_z_m": 0.0032,
+          "world_z_m": 0.0782
+        },
+        "Fastener_Steel_RR": {
+          "local_z_m": 0.0032,
+          "world_z_m": 0.0782
+        },
+        "Foot_Rubber_FL": {
+          "local_z_m": 0.004,
+          "world_z_m": 0.079
+        },
+        "Foot_Rubber_FR": {
+          "local_z_m": 0.004,
+          "world_z_m": 0.079
+        },
+        "Foot_Rubber_RL": {
+          "local_z_m": 0.004,
+          "world_z_m": 0.079
+        },
+        "Foot_Rubber_RR": {
+          "local_z_m": 0.004,
+          "world_z_m": 0.079
+        }
+      },
+      "278": {
+        "Fastener_Steel_FL": {
+          "local_z_m": 0.0032,
+          "world_z_m": 0.0282
+        },
+        "Fastener_Steel_FR": {
+          "local_z_m": 0.0032,
+          "world_z_m": 0.0282
+        },
+        "Fastener_Steel_RL": {
+          "local_z_m": 0.0032,
+          "world_z_m": 0.0282
+        },
+        "Fastener_Steel_RR": {
+          "local_z_m": 0.0032,
+          "world_z_m": 0.0282
+        },
+        "Foot_Rubber_FL": {
+          "local_z_m": 0.004,
+          "world_z_m": 0.029
+        },
+        "Foot_Rubber_FR": {
+          "local_z_m": 0.004,
+          "world_z_m": 0.029
+        },
+        "Foot_Rubber_RL": {
+          "local_z_m": 0.004,
+          "world_z_m": 0.029
+        },
+        "Foot_Rubber_RR": {
+          "local_z_m": 0.004,
+          "world_z_m": 0.029
+        }
+      },
+      "288": {
+        "Fastener_Steel_FL": {
+          "local_z_m": 0.0032,
+          "world_z_m": 0.0282
+        },
+        "Fastener_Steel_FR": {
+          "local_z_m": 0.0032,
+          "world_z_m": 0.0282
+        },
+        "Fastener_Steel_RL": {
+          "local_z_m": 0.0032,
+          "world_z_m": 0.0282
+        },
+        "Fastener_Steel_RR": {
+          "local_z_m": 0.0032,
+          "world_z_m": 0.0282
+        },
+        "Foot_Rubber_FL": {
+          "local_z_m": 0.004,
+          "world_z_m": 0.029
+        },
+        "Foot_Rubber_FR": {
+          "local_z_m": 0.004,
+          "world_z_m": 0.029
+        },
+        "Foot_Rubber_RL": {
+          "local_z_m": 0.004,
+          "world_z_m": 0.029
+        },
+        "Foot_Rubber_RR": {
+          "local_z_m": 0.004,
+          "world_z_m": 0.029
+        }
+      }
+    },
+    "all_eight_attached_without_local_z_drift": true
+  },
+  "light_energy_changes": {
+    "LIGHT_Back_Halo": {
+      "scale": 0.1,
+      "energy": 0.41999998688697815
+    }
+  },
+  "light_props_changed": {
+    "LIGHT_Back_Halo": {
+      "specular_factor": {
+        "before": 0.05000000074505806,
+        "after": 0.0
+      }
+    }
+  },
+  "glass_transmission_weight_unchanged": 1.0,
+  "external_assets_added": []
+}
