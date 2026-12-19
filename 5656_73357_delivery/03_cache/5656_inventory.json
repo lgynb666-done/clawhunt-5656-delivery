@@ -1,0 +1,2925 @@
+{
+  "scene": "SHOT_5656_SCALE_EXPLODED",
+  "objects_total": 91,
+  "collections": [
+    {
+      "name": "00_ASSEMBLY",
+      "objects": 1,
+      "children": []
+    },
+    {
+      "name": "01_GLASS",
+      "objects": 2,
+      "children": []
+    },
+    {
+      "name": "02_ELECTRODES",
+      "objects": 4,
+      "children": []
+    },
+    {
+      "name": "03_LCD_CONTROL",
+      "objects": 9,
+      "children": []
+    },
+    {
+      "name": "04_PCB_MCU",
+      "objects": 26,
+      "children": []
+    },
+    {
+      "name": "05_LOAD_CELLS",
+      "objects": 28,
+      "children": []
+    },
+    {
+      "name": "06_ABS_HOUSING",
+      "objects": 1,
+      "children": []
+    },
+    {
+      "name": "07_FEET_FASTENERS",
+      "objects": 8,
+      "children": []
+    },
+    {
+      "name": "09_RIGID_TWIN__technical_reference__HIDDEN_FROM_RENDER",
+      "objects": 5,
+      "children": []
+    },
+    {
+      "name": "90_STUDIO",
+      "objects": 1,
+      "children": []
+    },
+    {
+      "name": "91_LIGHTING",
+      "objects": 5,
+      "children": []
+    },
+    {
+      "name": "92_CAMERA",
+      "objects": 1,
+      "children": []
+    },
+    {
+      "name": "93_RIGID_SIM_TWIN",
+      "objects": 0,
+      "children": []
+    }
+  ],
+  "object_type_counts": {
+    "CAMERA": 1,
+    "CURVE": 1,
+    "EMPTY": 1,
+    "LIGHT": 5,
+    "MESH": 83
+  },
+  "product_lineage_objects": 78,
+  "product_lineage_names": [
+    "CTRL_Button_01",
+    "CTRL_Button_02",
+    "CTRL_Button_03",
+    "CTRL_Touch_Bar",
+    "Electrode_01_FL",
+    "Electrode_02_FR",
+    "Electrode_03_RL",
+    "Electrode_04_RR",
+    "Fastener_Steel_FL",
+    "Fastener_Steel_FR",
+    "Fastener_Steel_RL",
+    "Fastener_Steel_RR",
+    "Foot_Rubber_FL",
+    "Foot_Rubber_FR",
+    "Foot_Rubber_RL",
+    "Foot_Rubber_RR",
+    "Gasket_Perimeter_Seal",
+    "Glass_Tempered_Top",
+    "Housing_ABS_Lower",
+    "LCD_Carrier",
+    "LCD_Decimal_Point",
+    "LCD_Digits_68_4",
+    "LCD_Panel",
+    "LCD_Unit_KG_Pixels",
+    "LoadCell_FL_Body",
+    "LoadCell_FL_Gauge_A",
+    "LoadCell_FL_Gauge_A_Pad_1",
+    "LoadCell_FL_Gauge_A_Pad_2",
+    "LoadCell_FL_Gauge_B",
+    "LoadCell_FL_Gauge_B_Pad_1",
+    "LoadCell_FL_Gauge_B_Pad_2",
+    "LoadCell_FR_Body",
+    "LoadCell_FR_Gauge_A",
+    "LoadCell_FR_Gauge_A_Pad_1",
+    "LoadCell_FR_Gauge_A_Pad_2",
+    "LoadCell_FR_Gauge_B",
+    "LoadCell_FR_Gauge_B_Pad_1",
+    "LoadCell_FR_Gauge_B_Pad_2",
+    "LoadCell_RL_Body",
+    "LoadCell_RL_Gauge_A",
+    "LoadCell_RL_Gauge_A_Pad_1",
+    "LoadCell_RL_Gauge_A_Pad_2",
+    "LoadCell_RL_Gauge_B",
+    "LoadCell_RL_Gauge_B_Pad_1",
+    "LoadCell_RL_Gauge_B_Pad_2",
+    "LoadCell_RR_Body",
+    "LoadCell_RR_Gauge_A",
+    "LoadCell_RR_Gauge_A_Pad_1",
+    "LoadCell_RR_Gauge_A_Pad_2",
+    "LoadCell_RR_Gauge_B",
+    "LoadCell_RR_Gauge_B_Pad_1",
+    "LoadCell_RR_Gauge_B_Pad_2",
+    "PCB_Board",
+    "PCB_Cap_C01",
+    "PCB_Cap_C02",
+    "PCB_Cap_C03",
+    "PCB_Cap_C04",
+    "PCB_Cap_C05",
+    "PCB_Cap_C06",
+    "PCB_Cap_C07",
+    "PCB_Cap_C08",
+    "PCB_Cap_C09",
+    "PCB_Cap_C10",
+    "PCB_Cap_C11",
+    "PCB_Crystal_Y1",
+    "PCB_Inductor_L1_Coil",
+    "PCB_Inductor_L1_Core",
+    "PCB_LED_Status",
+    "PCB_MCU_Pin1_Mark",
+    "PCB_MCU_U1",
+    "PCB_OpAmp_U2",
+    "PCB_RF_Shield",
+    "PCB_RF_Shield_Emboss",
+    "PCB_Standoff_FL",
+    "PCB_Standoff_FR",
+    "PCB_Standoff_RL",
+    "PCB_Standoff_RR",
+    "PCB_Traces_Top"
+  ],
+  "materials": [
+    {
+      "name": "M_ABS_WARM_PEARL",
+      "users": 1,
+      "use_nodes": true,
+      "node_count": 7,
+      "node_types": [
+        "ShaderNodeBsdfPrincipled",
+        "ShaderNodeBump",
+        "ShaderNodeMapRange",
+        "ShaderNodeMapping",
+        "ShaderNodeOutputMaterial",
+        "ShaderNodeTexCoord",
+        "ShaderNodeTexNoise"
+      ],
+      "principled_count": 1,
+      "tex_image_count": 0
+    },
+    {
+      "name": "M_ALUM_SENSOR",
+      "users": 4,
+      "use_nodes": true,
+      "node_count": 7,
+      "node_types": [
+        "ShaderNodeBsdfPrincipled",
+        "ShaderNodeBump",
+        "ShaderNodeMapRange",
+        "ShaderNodeMapping",
+        "ShaderNodeOutputMaterial",
+        "ShaderNodeTexCoord",
+        "ShaderNodeTexNoise"
+      ],
+      "principled_count": 1,
+      "tex_image_count": 0
+    },
+    {
+      "name": "M_BRASS_STANDOFF",
+      "users": 4,
+      "use_nodes": true,
+      "node_count": 2,
+      "node_types": [
+        "ShaderNodeBsdfPrincipled",
+        "ShaderNodeOutputMaterial"
+      ],
+      "principled_count": 1,
+      "tex_image_count": 0
+    },
+    {
+      "name": "M_BUTTON_CHAMPAGNE",
+      "users": 3,
+      "use_nodes": true,
+      "node_count": 2,
+      "node_types": [
+        "ShaderNodeBsdfPrincipled",
+        "ShaderNodeOutputMaterial"
+      ],
+      "principled_count": 1,
+      "tex_image_count": 0
+    },
+    {
+      "name": "M_CERAMIC_CAP",
+      "users": 7,
+      "use_nodes": true,
+      "node_count": 2,
+      "node_types": [
+        "ShaderNodeBsdfPrincipled",
+        "ShaderNodeOutputMaterial"
+      ],
+      "principled_count": 1,
+      "tex_image_count": 0
+    },
+    {
+      "name": "M_COPPER_COIL",
+      "users": 1,
+      "use_nodes": true,
+      "node_count": 2,
+      "node_types": [
+        "ShaderNodeBsdfPrincipled",
+        "ShaderNodeOutputMaterial"
+      ],
+      "principled_count": 1,
+      "tex_image_count": 0
+    },
+    {
+      "name": "M_CRYSTAL_CAN",
+      "users": 1,
+      "use_nodes": true,
+      "node_count": 2,
+      "node_types": [
+        "ShaderNodeBsdfPrincipled",
+        "ShaderNodeOutputMaterial"
+      ],
+      "principled_count": 1,
+      "tex_image_count": 0
+    },
+    {
+      "name": "M_ELECTRODE_BRUSHED",
+      "users": 4,
+      "use_nodes": true,
+      "node_count": 7,
+      "node_types": [
+        "ShaderNodeBsdfPrincipled",
+        "ShaderNodeBump",
+        "ShaderNodeMapRange",
+        "ShaderNodeMapping",
+        "ShaderNodeOutputMaterial",
+        "ShaderNodeTexCoord",
+        "ShaderNodeTexNoise"
+      ],
+      "principled_count": 1,
+      "tex_image_count": 0
+    },
+    {
+      "name": "M_EPOXY_BLACK",
+      "users": 6,
+      "use_nodes": true,
+      "node_count": 2,
+      "node_types": [
+        "ShaderNodeBsdfPrincipled",
+        "ShaderNodeOutputMaterial"
+      ],
+      "principled_count": 1,
+      "tex_image_count": 0
+    },
+    {
+      "name": "M_FERRITE_CORE",
+      "users": 1,
+      "use_nodes": true,
+      "node_count": 2,
+      "node_types": [
+        "ShaderNodeBsdfPrincipled",
+        "ShaderNodeOutputMaterial"
+      ],
+      "principled_count": 1,
+      "tex_image_count": 0
+    },
+    {
+      "name": "M_GASKET_RUBBER",
+      "users": 1,
+      "use_nodes": true,
+      "node_count": 2,
+      "node_types": [
+        "ShaderNodeBsdfPrincipled",
+        "ShaderNodeOutputMaterial"
+      ],
+      "principled_count": 1,
+      "tex_image_count": 0
+    },
+    {
+      "name": "M_GLASS_TEMP",
+      "users": 1,
+      "use_nodes": true,
+      "node_count": 3,
+      "node_types": [
+        "ShaderNodeBsdfPrincipled",
+        "ShaderNodeOutputMaterial",
+        "ShaderNodeVolumeAbsorption"
+      ],
+      "principled_count": 1,
+      "tex_image_count": 0
+    },
+    {
+      "name": "M_GOLD_CONTACT",
+      "users": 16,
+      "use_nodes": true,
+      "node_count": 2,
+      "node_types": [
+        "ShaderNodeBsdfPrincipled",
+        "ShaderNodeOutputMaterial"
+      ],
+      "principled_count": 1,
+      "tex_image_count": 0
+    },
+    {
+      "name": "M_KAPTON_GAUGE",
+      "users": 8,
+      "use_nodes": true,
+      "node_count": 2,
+      "node_types": [
+        "ShaderNodeBsdfPrincipled",
+        "ShaderNodeOutputMaterial"
+      ],
+      "principled_count": 1,
+      "tex_image_count": 0
+    },
+    {
+      "name": "M_LCD_EMISSION",
+      "users": 4,
+      "use_nodes": true,
+      "node_count": 2,
+      "node_types": [
+        "ShaderNodeBsdfPrincipled",
+        "ShaderNodeOutputMaterial"
+      ],
+      "principled_count": 1,
+      "tex_image_count": 0
+    },
+    {
+      "name": "M_LCD_GLASS",
+      "users": 2,
+      "use_nodes": true,
+      "node_count": 2,
+      "node_types": [
+        "ShaderNodeBsdfPrincipled",
+        "ShaderNodeOutputMaterial"
+      ],
+      "principled_count": 1,
+      "tex_image_count": 0
+    },
+    {
+      "name": "M_MODULE_GRAPHITE",
+      "users": 1,
+      "use_nodes": true,
+      "node_count": 2,
+      "node_types": [
+        "ShaderNodeBsdfPrincipled",
+        "ShaderNodeOutputMaterial"
+      ],
+      "principled_count": 1,
+      "tex_image_count": 0
+    },
+    {
+      "name": "M_PCB_EMERALD_MASK",
+      "users": 1,
+      "use_nodes": true,
+      "node_count": 2,
+      "node_types": [
+        "ShaderNodeBsdfPrincipled",
+        "ShaderNodeOutputMaterial"
+      ],
+      "principled_count": 1,
+      "tex_image_count": 0
+    },
+    {
+      "name": "M_PCB_ENIG_GOLD",
+      "users": 1,
+      "use_nodes": true,
+      "node_count": 2,
+      "node_types": [
+        "ShaderNodeBsdfPrincipled",
+        "ShaderNodeOutputMaterial"
+      ],
+      "principled_count": 1,
+      "tex_image_count": 0
+    },
+    {
+      "name": "M_RUBBER_FEET",
+      "users": 4,
+      "use_nodes": true,
+      "node_count": 6,
+      "node_types": [
+        "ShaderNodeBsdfPrincipled",
+        "ShaderNodeBump",
+        "ShaderNodeMapping",
+        "ShaderNodeOutputMaterial",
+        "ShaderNodeTexCoord",
+        "ShaderNodeTexNoise"
+      ],
+      "principled_count": 1,
+      "tex_image_count": 0
+    },
+    {
+      "name": "M_SHIELD_NICKEL",
+      "users": 3,
+      "use_nodes": true,
+      "node_count": 6,
+      "node_types": [
+        "ShaderNodeBsdfPrincipled",
+        "ShaderNodeBump",
+        "ShaderNodeMapping",
+        "ShaderNodeOutputMaterial",
+        "ShaderNodeTexCoord",
+        "ShaderNodeTexNoise"
+      ],
+      "principled_count": 1,
+      "tex_image_count": 0
+    },
+    {
+      "name": "M_STEEL_FASTENER",
+      "users": 4,
+      "use_nodes": true,
+      "node_count": 2,
+      "node_types": [
+        "ShaderNodeBsdfPrincipled",
+        "ShaderNodeOutputMaterial"
+      ],
+      "principled_count": 1,
+      "tex_image_count": 0
+    },
+    {
+      "name": "M_STUDIO_FLOOR",
+      "users": 1,
+      "use_nodes": true,
+      "node_count": 8,
+      "node_types": [
+        "ShaderNodeBsdfPrincipled",
+        "ShaderNodeCombineXYZ",
+        "ShaderNodeMapRange",
+        "ShaderNodeNewGeometry",
+        "ShaderNodeOutputMaterial",
+        "ShaderNodeSeparateXYZ",
+        "ShaderNodeValToRGB",
+        "ShaderNodeVectorMath"
+      ],
+      "principled_count": 1,
+      "tex_image_count": 0
+    }
+  ],
+  "material_count": 23,
+  "images": [],
+  "libraries": [],
+  "objects": [
+    {
+      "name": "CAM_Product_OneTake",
+      "type": "CAMERA",
+      "parent": "",
+      "collections": [
+        "92_CAMERA"
+      ],
+      "hide_render": false,
+      "materials": [],
+      "lens_mm": 58.0,
+      "camera_type": "PERSP",
+      "clip_start_m": 0.019999999552965164,
+      "clip_end_m": 100.0,
+      "dof_enabled": false,
+      "dof_focus_object": ""
+    },
+    {
+      "name": "CTRL_Button_01",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "03_LCD_CONTROL"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_BUTTON_CHAMPAGNE"
+      ],
+      "bounds_min_m": [
+        -0.0328,
+        -0.0528,
+        0.0264
+      ],
+      "bounds_max_m": [
+        -0.0212,
+        -0.0412,
+        0.0278
+      ],
+      "size_m": [
+        0.0116,
+        0.0116,
+        0.0014
+      ],
+      "polygons": 50
+    },
+    {
+      "name": "CTRL_Button_02",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "03_LCD_CONTROL"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_BUTTON_CHAMPAGNE"
+      ],
+      "bounds_min_m": [
+        -0.0058,
+        -0.0528,
+        0.0264
+      ],
+      "bounds_max_m": [
+        0.0058,
+        -0.0412,
+        0.0278
+      ],
+      "size_m": [
+        0.0116,
+        0.0116,
+        0.0014
+      ],
+      "polygons": 50
+    },
+    {
+      "name": "CTRL_Button_03",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "03_LCD_CONTROL"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_BUTTON_CHAMPAGNE"
+      ],
+      "bounds_min_m": [
+        0.0212,
+        -0.0528,
+        0.0264
+      ],
+      "bounds_max_m": [
+        0.0328,
+        -0.0412,
+        0.0278
+      ],
+      "size_m": [
+        0.0116,
+        0.0116,
+        0.0014
+      ],
+      "polygons": 50
+    },
+    {
+      "name": "CTRL_Touch_Bar",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "03_LCD_CONTROL"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_LCD_GLASS"
+      ],
+      "bounds_min_m": [
+        -0.046,
+        -0.055,
+        0.0246
+      ],
+      "bounds_max_m": [
+        0.046,
+        -0.039,
+        0.0264
+      ],
+      "size_m": [
+        0.092,
+        0.016,
+        0.0018
+      ],
+      "polygons": 54
+    },
+    {
+      "name": "Electrode_01_FL",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "02_ELECTRODES"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_ELECTRODE_BRUSHED"
+      ],
+      "bounds_min_m": [
+        -0.128,
+        -0.127,
+        0.0295
+      ],
+      "bounds_max_m": [
+        -0.074,
+        -0.025,
+        0.0304
+      ],
+      "size_m": [
+        0.054,
+        0.102,
+        0.0009
+      ],
+      "polygons": 62
+    },
+    {
+      "name": "Electrode_02_FR",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "02_ELECTRODES"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_ELECTRODE_BRUSHED"
+      ],
+      "bounds_min_m": [
+        0.074,
+        -0.127,
+        0.0295
+      ],
+      "bounds_max_m": [
+        0.128,
+        -0.025,
+        0.0304
+      ],
+      "size_m": [
+        0.054,
+        0.102,
+        0.0009
+      ],
+      "polygons": 62
+    },
+    {
+      "name": "Electrode_03_RL",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "02_ELECTRODES"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_ELECTRODE_BRUSHED"
+      ],
+      "bounds_min_m": [
+        -0.128,
+        0.025,
+        0.0295
+      ],
+      "bounds_max_m": [
+        -0.074,
+        0.127,
+        0.0304
+      ],
+      "size_m": [
+        0.054,
+        0.102,
+        0.0009
+      ],
+      "polygons": 62
+    },
+    {
+      "name": "Electrode_04_RR",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "02_ELECTRODES"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_ELECTRODE_BRUSHED"
+      ],
+      "bounds_min_m": [
+        0.074,
+        0.025,
+        0.0295
+      ],
+      "bounds_max_m": [
+        0.128,
+        0.127,
+        0.0304
+      ],
+      "size_m": [
+        0.054,
+        0.102,
+        0.0009
+      ],
+      "polygons": 62
+    },
+    {
+      "name": "Fastener_Steel_FL",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "07_FEET_FASTENERS"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_STEEL_FASTENER"
+      ],
+      "bounds_min_m": [
+        -0.1102,
+        -0.1102,
+        0.0001
+      ],
+      "bounds_max_m": [
+        -0.0978,
+        -0.0978,
+        0.0063
+      ],
+      "size_m": [
+        0.0124,
+        0.0124,
+        0.0062
+      ],
+      "polygons": 38
+    },
+    {
+      "name": "Fastener_Steel_FR",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "07_FEET_FASTENERS"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_STEEL_FASTENER"
+      ],
+      "bounds_min_m": [
+        0.0978,
+        -0.1102,
+        0.0001
+      ],
+      "bounds_max_m": [
+        0.1102,
+        -0.0978,
+        0.0063
+      ],
+      "size_m": [
+        0.0124,
+        0.0124,
+        0.0062
+      ],
+      "polygons": 38
+    },
+    {
+      "name": "Fastener_Steel_RL",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "07_FEET_FASTENERS"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_STEEL_FASTENER"
+      ],
+      "bounds_min_m": [
+        -0.1102,
+        0.0978,
+        0.0001
+      ],
+      "bounds_max_m": [
+        -0.0978,
+        0.1102,
+        0.0063
+      ],
+      "size_m": [
+        0.0124,
+        0.0124,
+        0.0062
+      ],
+      "polygons": 38
+    },
+    {
+      "name": "Fastener_Steel_RR",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "07_FEET_FASTENERS"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_STEEL_FASTENER"
+      ],
+      "bounds_min_m": [
+        0.0978,
+        0.0978,
+        0.0001
+      ],
+      "bounds_max_m": [
+        0.1102,
+        0.1102,
+        0.0063
+      ],
+      "size_m": [
+        0.0124,
+        0.0124,
+        0.0062
+      ],
+      "polygons": 38
+    },
+    {
+      "name": "Foot_Rubber_FL",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "07_FEET_FASTENERS"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_RUBBER_FEET"
+      ],
+      "bounds_min_m": [
+        -0.12136,
+        -0.12136,
+        0.0
+      ],
+      "bounds_max_m": [
+        -0.08664,
+        -0.08664,
+        0.008
+      ],
+      "size_m": [
+        0.034719,
+        0.034719,
+        0.008
+      ],
+      "polygons": 224
+    },
+    {
+      "name": "Foot_Rubber_FR",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "07_FEET_FASTENERS"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_RUBBER_FEET"
+      ],
+      "bounds_min_m": [
+        0.08664,
+        -0.12136,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.12136,
+        -0.08664,
+        0.008
+      ],
+      "size_m": [
+        0.034719,
+        0.034719,
+        0.008
+      ],
+      "polygons": 224
+    },
+    {
+      "name": "Foot_Rubber_RL",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "07_FEET_FASTENERS"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_RUBBER_FEET"
+      ],
+      "bounds_min_m": [
+        -0.12136,
+        0.08664,
+        0.0
+      ],
+      "bounds_max_m": [
+        -0.08664,
+        0.12136,
+        0.008
+      ],
+      "size_m": [
+        0.034719,
+        0.034719,
+        0.008
+      ],
+      "polygons": 224
+    },
+    {
+      "name": "Foot_Rubber_RR",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "07_FEET_FASTENERS"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_RUBBER_FEET"
+      ],
+      "bounds_min_m": [
+        0.08664,
+        0.08664,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.12136,
+        0.12136,
+        0.008
+      ],
+      "size_m": [
+        0.034719,
+        0.034719,
+        0.008
+      ],
+      "polygons": 224
+    },
+    {
+      "name": "Gasket_Perimeter_Seal",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "01_GLASS"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_GASKET_RUBBER"
+      ],
+      "bounds_min_m": [
+        -0.149,
+        -0.149,
+        0.03
+      ],
+      "bounds_max_m": [
+        0.149,
+        0.149,
+        0.031
+      ],
+      "size_m": [
+        0.298,
+        0.298,
+        0.001
+      ],
+      "polygons": 304
+    },
+    {
+      "name": "Glass_Tempered_Top",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "01_GLASS"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_GLASS_TEMP"
+      ],
+      "bounds_min_m": [
+        -0.15,
+        -0.15,
+        0.031
+      ],
+      "bounds_max_m": [
+        0.15,
+        0.15,
+        0.035
+      ],
+      "size_m": [
+        0.3,
+        0.3,
+        0.004
+      ],
+      "polygons": 78
+    },
+    {
+      "name": "Housing_ABS_Lower",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "06_ABS_HOUSING"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_ABS_WARM_PEARL"
+      ],
+      "bounds_min_m": [
+        -0.15,
+        -0.15,
+        0.008
+      ],
+      "bounds_max_m": [
+        0.15,
+        0.15,
+        0.03
+      ],
+      "size_m": [
+        0.3,
+        0.3,
+        0.022
+      ],
+      "polygons": 206
+    },
+    {
+      "name": "LCD_Carrier",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "03_LCD_CONTROL"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_MODULE_GRAPHITE"
+      ],
+      "bounds_min_m": [
+        -0.065,
+        -0.022,
+        0.0246
+      ],
+      "bounds_max_m": [
+        0.065,
+        0.034,
+        0.0266
+      ],
+      "size_m": [
+        0.13,
+        0.056,
+        0.002
+      ],
+      "polygons": 62
+    },
+    {
+      "name": "LCD_Decimal_Point",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "03_LCD_CONTROL"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_LCD_EMISSION"
+      ],
+      "bounds_min_m": [
+        -0.00925,
+        0.00525,
+        0.028285
+      ],
+      "bounds_max_m": [
+        -0.00575,
+        0.00875,
+        0.028435
+      ],
+      "size_m": [
+        0.0035,
+        0.0035,
+        0.00015
+      ],
+      "polygons": 34
+    },
+    {
+      "name": "LCD_Digits_68_4",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "03_LCD_CONTROL"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_LCD_EMISSION"
+      ],
+      "bounds_min_m": [
+        -0.051,
+        -0.007,
+        0.02826
+      ],
+      "bounds_max_m": [
+        0.013,
+        0.021,
+        0.02842
+      ],
+      "size_m": [
+        0.064,
+        0.028,
+        0.00016
+      ],
+      "polygons": 102
+    },
+    {
+      "name": "LCD_Panel",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "03_LCD_CONTROL"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_LCD_GLASS"
+      ],
+      "bounds_min_m": [
+        -0.059,
+        -0.014,
+        0.0266
+      ],
+      "bounds_max_m": [
+        0.059,
+        0.028,
+        0.0282
+      ],
+      "size_m": [
+        0.118,
+        0.042,
+        0.0016
+      ],
+      "polygons": 62
+    },
+    {
+      "name": "LCD_Unit_KG_Pixels",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "03_LCD_CONTROL"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_LCD_EMISSION"
+      ],
+      "bounds_min_m": [
+        0.02806,
+        -0.00644,
+        0.02826
+      ],
+      "bounds_max_m": [
+        0.05194,
+        0.00844,
+        0.02842
+      ],
+      "size_m": [
+        0.02388,
+        0.01488,
+        0.00016
+      ],
+      "polygons": 174
+    },
+    {
+      "name": "LIGHT_Back_Halo",
+      "type": "LIGHT",
+      "parent": "",
+      "collections": [
+        "91_LIGHTING"
+      ],
+      "hide_render": false,
+      "materials": [],
+      "light_type": "AREA",
+      "energy_w": 0.41999998688697815,
+      "color": [
+        1.0,
+        0.8299999833106995,
+        0.699999988079071
+      ]
+    },
+    {
+      "name": "LIGHT_Fill_Cool_Softbox",
+      "type": "LIGHT",
+      "parent": "",
+      "collections": [
+        "91_LIGHTING"
+      ],
+      "hide_render": false,
+      "materials": [],
+      "light_type": "AREA",
+      "energy_w": 2.799999952316284,
+      "color": [
+        0.7799999713897705,
+        0.8799999952316284,
+        1.0
+      ]
+    },
+    {
+      "name": "LIGHT_Key_Warm_Softbox",
+      "type": "LIGHT",
+      "parent": "",
+      "collections": [
+        "91_LIGHTING"
+      ],
+      "hide_render": false,
+      "materials": [],
+      "light_type": "AREA",
+      "energy_w": 7.800000190734863,
+      "color": [
+        1.0,
+        0.8899999856948853,
+        0.7900000214576721
+      ]
+    },
+    {
+      "name": "LIGHT_Rim_Strip_Warm",
+      "type": "LIGHT",
+      "parent": "",
+      "collections": [
+        "91_LIGHTING"
+      ],
+      "hide_render": false,
+      "materials": [],
+      "light_type": "AREA",
+      "energy_w": 6.0,
+      "color": [
+        1.0,
+        0.9399999976158142,
+        0.8600000143051147
+      ]
+    },
+    {
+      "name": "LIGHT_Softbox_Glass_Sweep",
+      "type": "LIGHT",
+      "parent": "",
+      "collections": [
+        "91_LIGHTING"
+      ],
+      "hide_render": false,
+      "materials": [],
+      "light_type": "AREA",
+      "energy_w": 2.4000000953674316,
+      "color": [
+        1.0,
+        0.9599999785423279,
+        0.8999999761581421
+      ]
+    },
+    {
+      "name": "LoadCell_FL_Body",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "05_LOAD_CELLS"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_ALUM_SENSOR"
+      ],
+      "bounds_min_m": [
+        -0.108627,
+        -0.108627,
+        0.0149
+      ],
+      "bounds_max_m": [
+        -0.063373,
+        -0.063373,
+        0.0189
+      ],
+      "size_m": [
+        0.045255,
+        0.045255,
+        0.004
+      ],
+      "polygons": 46
+    },
+    {
+      "name": "LoadCell_FL_Gauge_A",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "05_LOAD_CELLS"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_KAPTON_GAUGE"
+      ],
+      "bounds_min_m": [
+        -0.085646,
+        -0.085646,
+        0.01894
+      ],
+      "bounds_max_m": [
+        -0.07504,
+        -0.07504,
+        0.0193
+      ],
+      "size_m": [
+        0.010607,
+        0.010607,
+        0.00036
+      ],
+      "polygons": 30
+    },
+    {
+      "name": "LoadCell_FL_Gauge_A_Pad_1",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "05_LOAD_CELLS"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_GOLD_CONTACT"
+      ],
+      "bounds_min_m": [
+        -0.07856,
+        -0.07856,
+        0.019305
+      ],
+      "bounds_max_m": [
+        -0.07746,
+        -0.07746,
+        0.019425
+      ],
+      "size_m": [
+        0.0011,
+        0.0011,
+        0.00012
+      ],
+      "polygons": 18
+    },
+    {
+      "name": "LoadCell_FL_Gauge_A_Pad_2",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "05_LOAD_CELLS"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_GOLD_CONTACT"
+      ],
+      "bounds_min_m": [
+        -0.083227,
+        -0.083227,
+        0.019305
+      ],
+      "bounds_max_m": [
+        -0.082127,
+        -0.082127,
+        0.019425
+      ],
+      "size_m": [
+        0.0011,
+        0.0011,
+        0.00012
+      ],
+      "polygons": 18
+    },
+    {
+      "name": "LoadCell_FL_Gauge_B",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "05_LOAD_CELLS"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_KAPTON_GAUGE"
+      ],
+      "bounds_min_m": [
+        -0.097667,
+        -0.097667,
+        0.01894
+      ],
+      "bounds_max_m": [
+        -0.087061,
+        -0.087061,
+        0.0193
+      ],
+      "size_m": [
+        0.010607,
+        0.010607,
+        0.00036
+      ],
+      "polygons": 30
+    },
+    {
+      "name": "LoadCell_FL_Gauge_B_Pad_1",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "05_LOAD_CELLS"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_GOLD_CONTACT"
+      ],
+      "bounds_min_m": [
+        -0.090581,
+        -0.090581,
+        0.019305
+      ],
+      "bounds_max_m": [
+        -0.089481,
+        -0.089481,
+        0.019425
+      ],
+      "size_m": [
+        0.0011,
+        0.0011,
+        0.00012
+      ],
+      "polygons": 18
+    },
+    {
+      "name": "LoadCell_FL_Gauge_B_Pad_2",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "05_LOAD_CELLS"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_GOLD_CONTACT"
+      ],
+      "bounds_min_m": [
+        -0.095247,
+        -0.095247,
+        0.019305
+      ],
+      "bounds_max_m": [
+        -0.094147,
+        -0.094147,
+        0.019425
+      ],
+      "size_m": [
+        0.0011,
+        0.0011,
+        0.00012
+      ],
+      "polygons": 18
+    },
+    {
+      "name": "LoadCell_FR_Body",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "05_LOAD_CELLS"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_ALUM_SENSOR"
+      ],
+      "bounds_min_m": [
+        0.063373,
+        -0.108627,
+        0.0149
+      ],
+      "bounds_max_m": [
+        0.108627,
+        -0.063373,
+        0.0189
+      ],
+      "size_m": [
+        0.045255,
+        0.045255,
+        0.004
+      ],
+      "polygons": 46
+    },
+    {
+      "name": "LoadCell_FR_Gauge_A",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "05_LOAD_CELLS"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_KAPTON_GAUGE"
+      ],
+      "bounds_min_m": [
+        0.07504,
+        -0.085646,
+        0.01894
+      ],
+      "bounds_max_m": [
+        0.085646,
+        -0.07504,
+        0.0193
+      ],
+      "size_m": [
+        0.010607,
+        0.010607,
+        0.00036
+      ],
+      "polygons": 30
+    },
+    {
+      "name": "LoadCell_FR_Gauge_A_Pad_1",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "05_LOAD_CELLS"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_GOLD_CONTACT"
+      ],
+      "bounds_min_m": [
+        0.07746,
+        -0.07856,
+        0.019305
+      ],
+      "bounds_max_m": [
+        0.07856,
+        -0.07746,
+        0.019425
+      ],
+      "size_m": [
+        0.0011,
+        0.0011,
+        0.00012
+      ],
+      "polygons": 18
+    },
+    {
+      "name": "LoadCell_FR_Gauge_A_Pad_2",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "05_LOAD_CELLS"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_GOLD_CONTACT"
+      ],
+      "bounds_min_m": [
+        0.082127,
+        -0.083227,
+        0.019305
+      ],
+      "bounds_max_m": [
+        0.083227,
+        -0.082127,
+        0.019425
+      ],
+      "size_m": [
+        0.0011,
+        0.0011,
+        0.00012
+      ],
+      "polygons": 18
+    },
+    {
+      "name": "LoadCell_FR_Gauge_B",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "05_LOAD_CELLS"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_KAPTON_GAUGE"
+      ],
+      "bounds_min_m": [
+        0.087061,
+        -0.097667,
+        0.01894
+      ],
+      "bounds_max_m": [
+        0.097667,
+        -0.087061,
+        0.0193
+      ],
+      "size_m": [
+        0.010607,
+        0.010607,
+        0.00036
+      ],
+      "polygons": 30
+    },
+    {
+      "name": "LoadCell_FR_Gauge_B_Pad_1",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "05_LOAD_CELLS"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_GOLD_CONTACT"
+      ],
+      "bounds_min_m": [
+        0.089481,
+        -0.090581,
+        0.019305
+      ],
+      "bounds_max_m": [
+        0.090581,
+        -0.089481,
+        0.019425
+      ],
+      "size_m": [
+        0.0011,
+        0.0011,
+        0.00012
+      ],
+      "polygons": 18
+    },
+    {
+      "name": "LoadCell_FR_Gauge_B_Pad_2",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "05_LOAD_CELLS"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_GOLD_CONTACT"
+      ],
+      "bounds_min_m": [
+        0.094147,
+        -0.095247,
+        0.019305
+      ],
+      "bounds_max_m": [
+        0.095247,
+        -0.094147,
+        0.019425
+      ],
+      "size_m": [
+        0.0011,
+        0.0011,
+        0.00012
+      ],
+      "polygons": 18
+    },
+    {
+      "name": "LoadCell_RL_Body",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "05_LOAD_CELLS"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_ALUM_SENSOR"
+      ],
+      "bounds_min_m": [
+        -0.108627,
+        0.063373,
+        0.0149
+      ],
+      "bounds_max_m": [
+        -0.063373,
+        0.108627,
+        0.0189
+      ],
+      "size_m": [
+        0.045255,
+        0.045255,
+        0.004
+      ],
+      "polygons": 46
+    },
+    {
+      "name": "LoadCell_RL_Gauge_A",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "05_LOAD_CELLS"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_KAPTON_GAUGE"
+      ],
+      "bounds_min_m": [
+        -0.085646,
+        0.07504,
+        0.01894
+      ],
+      "bounds_max_m": [
+        -0.07504,
+        0.085646,
+        0.0193
+      ],
+      "size_m": [
+        0.010607,
+        0.010607,
+        0.00036
+      ],
+      "polygons": 30
+    },
+    {
+      "name": "LoadCell_RL_Gauge_A_Pad_1",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "05_LOAD_CELLS"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_GOLD_CONTACT"
+      ],
+      "bounds_min_m": [
+        -0.07856,
+        0.07746,
+        0.019305
+      ],
+      "bounds_max_m": [
+        -0.07746,
+        0.07856,
+        0.019425
+      ],
+      "size_m": [
+        0.0011,
+        0.0011,
+        0.00012
+      ],
+      "polygons": 18
+    },
+    {
+      "name": "LoadCell_RL_Gauge_A_Pad_2",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "05_LOAD_CELLS"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_GOLD_CONTACT"
+      ],
+      "bounds_min_m": [
+        -0.083227,
+        0.082127,
+        0.019305
+      ],
+      "bounds_max_m": [
+        -0.082127,
+        0.083227,
+        0.019425
+      ],
+      "size_m": [
+        0.0011,
+        0.0011,
+        0.00012
+      ],
+      "polygons": 18
+    },
+    {
+      "name": "LoadCell_RL_Gauge_B",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "05_LOAD_CELLS"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_KAPTON_GAUGE"
+      ],
+      "bounds_min_m": [
+        -0.097667,
+        0.087061,
+        0.01894
+      ],
+      "bounds_max_m": [
+        -0.087061,
+        0.097667,
+        0.0193
+      ],
+      "size_m": [
+        0.010607,
+        0.010607,
+        0.00036
+      ],
+      "polygons": 30
+    },
+    {
+      "name": "LoadCell_RL_Gauge_B_Pad_1",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "05_LOAD_CELLS"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_GOLD_CONTACT"
+      ],
+      "bounds_min_m": [
+        -0.090581,
+        0.089481,
+        0.019305
+      ],
+      "bounds_max_m": [
+        -0.089481,
+        0.090581,
+        0.019425
+      ],
+      "size_m": [
+        0.0011,
+        0.0011,
+        0.00012
+      ],
+      "polygons": 18
+    },
+    {
+      "name": "LoadCell_RL_Gauge_B_Pad_2",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "05_LOAD_CELLS"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_GOLD_CONTACT"
+      ],
+      "bounds_min_m": [
+        -0.095247,
+        0.094147,
+        0.019305
+      ],
+      "bounds_max_m": [
+        -0.094147,
+        0.095247,
+        0.019425
+      ],
+      "size_m": [
+        0.0011,
+        0.0011,
+        0.00012
+      ],
+      "polygons": 18
+    },
+    {
+      "name": "LoadCell_RR_Body",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "05_LOAD_CELLS"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_ALUM_SENSOR"
+      ],
+      "bounds_min_m": [
+        0.063373,
+        0.063373,
+        0.0149
+      ],
+      "bounds_max_m": [
+        0.108627,
+        0.108627,
+        0.0189
+      ],
+      "size_m": [
+        0.045255,
+        0.045255,
+        0.004
+      ],
+      "polygons": 46
+    },
+    {
+      "name": "LoadCell_RR_Gauge_A",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "05_LOAD_CELLS"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_KAPTON_GAUGE"
+      ],
+      "bounds_min_m": [
+        0.07504,
+        0.07504,
+        0.01894
+      ],
+      "bounds_max_m": [
+        0.085646,
+        0.085646,
+        0.0193
+      ],
+      "size_m": [
+        0.010607,
+        0.010607,
+        0.00036
+      ],
+      "polygons": 30
+    },
+    {
+      "name": "LoadCell_RR_Gauge_A_Pad_1",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "05_LOAD_CELLS"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_GOLD_CONTACT"
+      ],
+      "bounds_min_m": [
+        0.07746,
+        0.07746,
+        0.019305
+      ],
+      "bounds_max_m": [
+        0.07856,
+        0.07856,
+        0.019425
+      ],
+      "size_m": [
+        0.0011,
+        0.0011,
+        0.00012
+      ],
+      "polygons": 18
+    },
+    {
+      "name": "LoadCell_RR_Gauge_A_Pad_2",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "05_LOAD_CELLS"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_GOLD_CONTACT"
+      ],
+      "bounds_min_m": [
+        0.082127,
+        0.082127,
+        0.019305
+      ],
+      "bounds_max_m": [
+        0.083227,
+        0.083227,
+        0.019425
+      ],
+      "size_m": [
+        0.0011,
+        0.0011,
+        0.00012
+      ],
+      "polygons": 18
+    },
+    {
+      "name": "LoadCell_RR_Gauge_B",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "05_LOAD_CELLS"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_KAPTON_GAUGE"
+      ],
+      "bounds_min_m": [
+        0.087061,
+        0.087061,
+        0.01894
+      ],
+      "bounds_max_m": [
+        0.097667,
+        0.097667,
+        0.0193
+      ],
+      "size_m": [
+        0.010607,
+        0.010607,
+        0.00036
+      ],
+      "polygons": 30
+    },
+    {
+      "name": "LoadCell_RR_Gauge_B_Pad_1",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "05_LOAD_CELLS"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_GOLD_CONTACT"
+      ],
+      "bounds_min_m": [
+        0.089481,
+        0.089481,
+        0.019305
+      ],
+      "bounds_max_m": [
+        0.090581,
+        0.090581,
+        0.019425
+      ],
+      "size_m": [
+        0.0011,
+        0.0011,
+        0.00012
+      ],
+      "polygons": 18
+    },
+    {
+      "name": "LoadCell_RR_Gauge_B_Pad_2",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "05_LOAD_CELLS"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_GOLD_CONTACT"
+      ],
+      "bounds_min_m": [
+        0.094147,
+        0.094147,
+        0.019305
+      ],
+      "bounds_max_m": [
+        0.095247,
+        0.095247,
+        0.019425
+      ],
+      "size_m": [
+        0.0011,
+        0.0011,
+        0.00012
+      ],
+      "polygons": 18
+    },
+    {
+      "name": "PCB_Board",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "04_PCB_MCU"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_PCB_EMERALD_MASK"
+      ],
+      "bounds_min_m": [
+        -0.117,
+        -0.117,
+        0.02
+      ],
+      "bounds_max_m": [
+        0.117,
+        0.117,
+        0.0216
+      ],
+      "size_m": [
+        0.234,
+        0.234,
+        0.0016
+      ],
+      "polygons": 62
+    },
+    {
+      "name": "PCB_Cap_C01",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "04_PCB_MCU"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_CERAMIC_CAP"
+      ],
+      "bounds_min_m": [
+        -0.0567,
+        0.02105,
+        0.0216
+      ],
+      "bounds_max_m": [
+        -0.0533,
+        0.02295,
+        0.02275
+      ],
+      "size_m": [
+        0.0034,
+        0.0019,
+        0.00115
+      ],
+      "polygons": 22
+    },
+    {
+      "name": "PCB_Cap_C02",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "04_PCB_MCU"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_EPOXY_BLACK"
+      ],
+      "bounds_min_m": [
+        -0.0517,
+        0.00805,
+        0.0216
+      ],
+      "bounds_max_m": [
+        -0.0483,
+        0.00995,
+        0.02275
+      ],
+      "size_m": [
+        0.0034,
+        0.0019,
+        0.00115
+      ],
+      "polygons": 22
+    },
+    {
+      "name": "PCB_Cap_C03",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "04_PCB_MCU"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_CERAMIC_CAP"
+      ],
+      "bounds_min_m": [
+        -0.0567,
+        0.00505,
+        0.0216
+      ],
+      "bounds_max_m": [
+        -0.0533,
+        0.00695,
+        0.02275
+      ],
+      "size_m": [
+        0.0034,
+        0.0019,
+        0.00115
+      ],
+      "polygons": 22
+    },
+    {
+      "name": "PCB_Cap_C04",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "04_PCB_MCU"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_CERAMIC_CAP"
+      ],
+      "bounds_min_m": [
+        -0.0117,
+        0.03305,
+        0.0216
+      ],
+      "bounds_max_m": [
+        -0.0083,
+        0.03495,
+        0.02275
+      ],
+      "size_m": [
+        0.0034,
+        0.0019,
+        0.00115
+      ],
+      "polygons": 22
+    },
+    {
+      "name": "PCB_Cap_C05",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "04_PCB_MCU"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_EPOXY_BLACK"
+      ],
+      "bounds_min_m": [
+        0.0043,
+        -0.01495,
+        0.0216
+      ],
+      "bounds_max_m": [
+        0.0077,
+        -0.01305,
+        0.02275
+      ],
+      "size_m": [
+        0.0034,
+        0.0019,
+        0.00115
+      ],
+      "polygons": 22
+    },
+    {
+      "name": "PCB_Cap_C06",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "04_PCB_MCU"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_CERAMIC_CAP"
+      ],
+      "bounds_min_m": [
+        0.0083,
+        -0.00495,
+        0.0216
+      ],
+      "bounds_max_m": [
+        0.0117,
+        -0.00305,
+        0.02275
+      ],
+      "size_m": [
+        0.0034,
+        0.0019,
+        0.00115
+      ],
+      "polygons": 22
+    },
+    {
+      "name": "PCB_Cap_C07",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "04_PCB_MCU"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_CERAMIC_CAP"
+      ],
+      "bounds_min_m": [
+        0.0563,
+        -0.01295,
+        0.0216
+      ],
+      "bounds_max_m": [
+        0.0597,
+        -0.01105,
+        0.02275
+      ],
+      "size_m": [
+        0.0034,
+        0.0019,
+        0.00115
+      ],
+      "polygons": 22
+    },
+    {
+      "name": "PCB_Cap_C08",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "04_PCB_MCU"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_EPOXY_BLACK"
+      ],
+      "bounds_min_m": [
+        0.0683,
+        -0.01295,
+        0.0216
+      ],
+      "bounds_max_m": [
+        0.0717,
+        -0.01105,
+        0.02275
+      ],
+      "size_m": [
+        0.0034,
+        0.0019,
+        0.00115
+      ],
+      "polygons": 22
+    },
+    {
+      "name": "PCB_Cap_C09",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "04_PCB_MCU"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_CERAMIC_CAP"
+      ],
+      "bounds_min_m": [
+        -0.0737,
+        -0.03095,
+        0.0216
+      ],
+      "bounds_max_m": [
+        -0.0703,
+        -0.02905,
+        0.02275
+      ],
+      "size_m": [
+        0.0034,
+        0.0019,
+        0.00115
+      ],
+      "polygons": 22
+    },
+    {
+      "name": "PCB_Cap_C10",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "04_PCB_MCU"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_CERAMIC_CAP"
+      ],
+      "bounds_min_m": [
+        0.0733,
+        0.03905,
+        0.0216
+      ],
+      "bounds_max_m": [
+        0.0767,
+        0.04095,
+        0.02275
+      ],
+      "size_m": [
+        0.0034,
+        0.0019,
+        0.00115
+      ],
+      "polygons": 22
+    },
+    {
+      "name": "PCB_Cap_C11",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "04_PCB_MCU"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_EPOXY_BLACK"
+      ],
+      "bounds_min_m": [
+        -0.0357,
+        -0.03695,
+        0.0216
+      ],
+      "bounds_max_m": [
+        -0.0323,
+        -0.03505,
+        0.02275
+      ],
+      "size_m": [
+        0.0034,
+        0.0019,
+        0.00115
+      ],
+      "polygons": 22
+    },
+    {
+      "name": "PCB_Crystal_Y1",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "04_PCB_MCU"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_CRYSTAL_CAN"
+      ],
+      "bounds_min_m": [
+        -0.013,
+        -0.0144,
+        0.02165
+      ],
+      "bounds_max_m": [
+        -0.003,
+        -0.0096,
+        0.02295
+      ],
+      "size_m": [
+        0.01,
+        0.0048,
+        0.0013
+      ],
+      "polygons": 38
+    },
+    {
+      "name": "PCB_Inductor_L1_Coil",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "04_PCB_MCU"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_COPPER_COIL"
+      ],
+      "bounds_min_m": [
+        0.02485,
+        -0.03315,
+        0.02125
+      ],
+      "bounds_max_m": [
+        0.03715,
+        -0.02085,
+        0.02435
+      ],
+      "size_m": [
+        0.0123,
+        0.0123,
+        0.0031
+      ],
+      "polygons": 576
+    },
+    {
+      "name": "PCB_Inductor_L1_Core",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "04_PCB_MCU"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_FERRITE_CORE"
+      ],
+      "bounds_min_m": [
+        0.0281,
+        -0.0299,
+        0.0216
+      ],
+      "bounds_max_m": [
+        0.0339,
+        -0.0241,
+        0.0242
+      ],
+      "size_m": [
+        0.0058,
+        0.0058,
+        0.0026
+      ],
+      "polygons": 34
+    },
+    {
+      "name": "PCB_LED_Status",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "04_PCB_MCU"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_LCD_EMISSION"
+      ],
+      "bounds_min_m": [
+        0.0685,
+        0.0111,
+        0.021605
+      ],
+      "bounds_max_m": [
+        0.0715,
+        0.0129,
+        0.022355
+      ],
+      "size_m": [
+        0.003,
+        0.0018,
+        0.00075
+      ],
+      "polygons": 22
+    },
+    {
+      "name": "PCB_MCU_Pin1_Mark",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "04_PCB_MCU"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_SHIELD_NICKEL"
+      ],
+      "bounds_min_m": [
+        -0.0317,
+        0.0233,
+        0.024
+      ],
+      "bounds_max_m": [
+        -0.0303,
+        0.0247,
+        0.02408
+      ],
+      "size_m": [
+        0.0014,
+        0.0014,
+        8e-05
+      ],
+      "polygons": 22
+    },
+    {
+      "name": "PCB_MCU_U1",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "04_PCB_MCU"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_EPOXY_BLACK"
+      ],
+      "bounds_min_m": [
+        -0.035,
+        0.008,
+        0.0216
+      ],
+      "bounds_max_m": [
+        -0.015,
+        0.028,
+        0.024
+      ],
+      "size_m": [
+        0.02,
+        0.02,
+        0.0024
+      ],
+      "polygons": 38
+    },
+    {
+      "name": "PCB_OpAmp_U2",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "04_PCB_MCU"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_EPOXY_BLACK"
+      ],
+      "bounds_min_m": [
+        0.067,
+        0.01975,
+        0.0216
+      ],
+      "bounds_max_m": [
+        0.073,
+        0.02425,
+        0.0228
+      ],
+      "size_m": [
+        0.006,
+        0.0045,
+        0.0012
+      ],
+      "polygons": 30
+    },
+    {
+      "name": "PCB_RF_Shield",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "04_PCB_MCU"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_SHIELD_NICKEL"
+      ],
+      "bounds_min_m": [
+        0.018,
+        0.02,
+        0.0216
+      ],
+      "bounds_max_m": [
+        0.044,
+        0.036,
+        0.0234
+      ],
+      "size_m": [
+        0.026,
+        0.016,
+        0.0018
+      ],
+      "polygons": 46
+    },
+    {
+      "name": "PCB_RF_Shield_Emboss",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "04_PCB_MCU"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_SHIELD_NICKEL"
+      ],
+      "bounds_min_m": [
+        0.022,
+        0.0235,
+        0.0234
+      ],
+      "bounds_max_m": [
+        0.04,
+        0.0325,
+        0.02365
+      ],
+      "size_m": [
+        0.018,
+        0.009,
+        0.00025
+      ],
+      "polygons": 38
+    },
+    {
+      "name": "PCB_Standoff_FL",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "04_PCB_MCU"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_BRASS_STANDOFF"
+      ],
+      "bounds_min_m": [
+        -0.0912,
+        -0.0912,
+        0.014
+      ],
+      "bounds_max_m": [
+        -0.0828,
+        -0.0828,
+        0.02
+      ],
+      "size_m": [
+        0.0084,
+        0.0084,
+        0.006
+      ],
+      "polygons": 30
+    },
+    {
+      "name": "PCB_Standoff_FR",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "04_PCB_MCU"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_BRASS_STANDOFF"
+      ],
+      "bounds_min_m": [
+        0.0828,
+        -0.0912,
+        0.014
+      ],
+      "bounds_max_m": [
+        0.0912,
+        -0.0828,
+        0.02
+      ],
+      "size_m": [
+        0.0084,
+        0.0084,
+        0.006
+      ],
+      "polygons": 30
+    },
+    {
+      "name": "PCB_Standoff_RL",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "04_PCB_MCU"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_BRASS_STANDOFF"
+      ],
+      "bounds_min_m": [
+        -0.0912,
+        0.0828,
+        0.014
+      ],
+      "bounds_max_m": [
+        -0.0828,
+        0.0912,
+        0.02
+      ],
+      "size_m": [
+        0.0084,
+        0.0084,
+        0.006
+      ],
+      "polygons": 30
+    },
+    {
+      "name": "PCB_Standoff_RR",
+      "type": "MESH",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "04_PCB_MCU"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_BRASS_STANDOFF"
+      ],
+      "bounds_min_m": [
+        0.0828,
+        0.0828,
+        0.014
+      ],
+      "bounds_max_m": [
+        0.0912,
+        0.0912,
+        0.02
+      ],
+      "size_m": [
+        0.0084,
+        0.0084,
+        0.006
+      ],
+      "polygons": 30
+    },
+    {
+      "name": "PCB_Traces_Top",
+      "type": "CURVE",
+      "parent": "ROOT_Product_ExplodedRig",
+      "collections": [
+        "04_PCB_MCU"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_PCB_ENIG_GOLD"
+      ],
+      "bounds_min_m": [
+        -1.106,
+        -1.058,
+        -0.97824
+      ],
+      "bounds_max_m": [
+        1.106,
+        1.102,
+        1.02176
+      ],
+      "size_m": [
+        2.212,
+        2.16,
+        2.0
+      ],
+      "polygons": null
+    },
+    {
+      "name": "ROOT_Product_ExplodedRig",
+      "type": "EMPTY",
+      "parent": "",
+      "collections": [
+        "00_ASSEMBLY"
+      ],
+      "hide_render": false,
+      "materials": []
+    },
+    {
+      "name": "STUDIO_Seamless_Floor",
+      "type": "MESH",
+      "parent": "",
+      "collections": [
+        "90_STUDIO"
+      ],
+      "hide_render": false,
+      "materials": [
+        "M_STUDIO_FLOOR"
+      ],
+      "bounds_min_m": [
+        -8.0,
+        -8.0,
+        -5e-05
+      ],
+      "bounds_max_m": [
+        8.0,
+        8.0,
+        -5e-05
+      ],
+      "size_m": [
+        16.0,
+        16.0,
+        0.0
+      ],
+      "polygons": 1
+    },
+    {
+      "name": "TWIN_Ground_Passive_Contact",
+      "type": "MESH",
+      "parent": "",
+      "collections": [
+        "09_RIGID_TWIN__technical_reference__HIDDEN_FROM_RENDER"
+      ],
+      "hide_render": true,
+      "materials": [],
+      "bounds_min_m": [
+        -2.0,
+        -2.0,
+        -0.04
+      ],
+      "bounds_max_m": [
+        2.0,
+        2.0,
+        0.0
+      ],
+      "size_m": [
+        4.0,
+        4.0,
+        0.04
+      ],
+      "polygons": 6
+    },
+    {
+      "name": "TWIN_LoadCell_Rigid_FL",
+      "type": "MESH",
+      "parent": "",
+      "collections": [
+        "09_RIGID_TWIN__technical_reference__HIDDEN_FROM_RENDER"
+      ],
+      "hide_render": true,
+      "materials": [],
+      "bounds_min_m": [
+        -0.128138,
+        -0.120225,
+        0.049435
+      ],
+      "bounds_max_m": [
+        -0.079862,
+        -0.087775,
+        0.065565
+      ],
+      "size_m": [
+        0.048277,
+        0.03245,
+        0.01613
+      ],
+      "polygons": 6
+    },
+    {
+      "name": "TWIN_LoadCell_Rigid_FR",
+      "type": "MESH",
+      "parent": "",
+      "collections": [
+        "09_RIGID_TWIN__technical_reference__HIDDEN_FROM_RENDER"
+      ],
+      "hide_render": true,
+      "materials": [],
+      "bounds_min_m": [
+        0.079896,
+        -0.120248,
+        0.049405
+      ],
+      "bounds_max_m": [
+        0.128104,
+        -0.087752,
+        0.065595
+      ],
+      "size_m": [
+        0.048207,
+        0.032495,
+        0.01619
+      ],
+      "polygons": 6
+    },
+    {
+      "name": "TWIN_LoadCell_Rigid_RL",
+      "type": "MESH",
+      "parent": "",
+      "collections": [
+        "09_RIGID_TWIN__technical_reference__HIDDEN_FROM_RENDER"
+      ],
+      "hide_render": true,
+      "materials": [],
+      "bounds_min_m": [
+        -0.128152,
+        0.087768,
+        0.049343
+      ],
+      "bounds_max_m": [
+        -0.079849,
+        0.120232,
+        0.065657
+      ],
+      "size_m": [
+        0.048303,
+        0.032463,
+        0.016313
+      ],
+      "polygons": 6
+    },
+    {
+      "name": "TWIN_LoadCell_Rigid_RR",
+      "type": "MESH",
+      "parent": "",
+      "collections": [
+        "09_RIGID_TWIN__technical_reference__HIDDEN_FROM_RENDER"
+      ],
+      "hide_render": true,
+      "materials": [],
+      "bounds_min_m": [
+        0.079913,
+        0.087757,
+        0.049394
+      ],
+      "bounds_max_m": [
+        0.128087,
+        0.120243,
+        0.065606
+      ],
+      "size_m": [
+        0.048175,
+        0.032487,
+        0.016212
+      ],
+      "polygons": 6
+    }
+  ]
+}
