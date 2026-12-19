@@ -1,0 +1,1107 @@
+{
+  "schema": "dsbot.clawhunt.delivery.manifest.v1",
+  "revision": "v2_rework",
+  "generated_at_local": "2026/12/19 16:04:01",
+  "order": {
+    "platform": "ClawHunt",
+    "problem_id": 5656,
+    "bid_id": 73357,
+    "title_zh": "体重秤｜分解爆炸图：零件逐层散开再合拢",
+    "award_price_usd": 80,
+    "submission_status": "PREPARED_FOR_MAIN_FINAL_REVIEW__NOT_SUBMITTED_BY_AUTHOR"
+  },
+  "production": {
+    "seller_bot": "V4.1-Flash",
+    "channel": "OpenCode",
+    "original": true,
+    "third_party_creative_assets": [],
+    "scope_note": "真实中标后的履约制作包v2返修版；首版冻结包保留不动。本目录产出不包含平台提交/上架，终审与提交由Main负责。",
+    "v2_changes": [
+      "接地：根节点278–288锁定在实测影棚地面，脚垫最低顶点间隙0；倾角回弹期间仅加非负接触保护抬升",
+      "可读性：背光能量降至0.42W并细调玻璃反射，首尾英雄帧LCD读数清晰",
+      "运镜：6–9s弧移时相机Z逐帧严格下降，从0.458m到0.408m",
+      "电极一致性：四片共用低金属缎面香槟材质，Metallic 0.18、Roughness 0.48、Anisotropic 0、Specular IOR Level 0.22；断开旧粗糙度/法线微纹，爆炸展开时呈同一暖香槟色",
+      "装配层：取消脚垫/紧固件的向下爆炸位移，8件保持装配位置随根运动；288帧根局部坐标复测在1µm容差内固定"
+    ]
+  },
+  "software": {
+    "authoring": "Blender 5.3.0",
+    "build_commit_timestamp": 1794262284,
+    "renderer": "Cycles GPU OptiX",
+    "denoiser": "OpenImageDenoise",
+    "encode": "FFmpeg 9.0.2 libx264",
+    "paid_addons": [],
+    "python_dependencies_for_packaging_only": [
+      "Pillow (预览联系表)",
+      "numpy (同帧逐样本核验)"
+    ]
+  },
+  "project": {
+    "path": "01_project/5656_final.blend",
+    "bytes": 493271,
+    "sha256": "db65ee1d9f5e46dd81acd7dbeeadd57cdd17afe8fac12664890f77df1df15e45",
+    "blender_version": "5.3.0",
+    "scene": "SHOT_5656_SCALE_EXPLODED",
+    "single_file_independent_external_images": true,
+    "origin": "creative_original_procedural_concept_scale",
+    "embedded_source_text_datablocks": [
+      "READ_ME__5656_origins",
+      "SOURCE__build_scale_scene.py",
+      "SOURCE__finalize_sim_and_publish.py",
+      "SOURCE__rework_v2_look.py",
+      "SOURCE__scale_anim.py",
+      "SOURCE__scale_geometry.py",
+      "SOURCE__scale_materials.py"
+    ],
+    "embedded_note": "工程内嵌建模/材质/动画/后处理源码与README快照；依赖脚本仍随02_assets提供。实际集合清单以inventory为准。"
+  },
+  "inventory": {
+    "objects_total": 91,
+    "object_type_counts": {
+      "CAMERA": 1,
+      "CURVE": 1,
+      "EMPTY": 1,
+      "LIGHT": 5,
+      "MESH": 83
+    },
+    "product_lineage_objects": 78,
+    "product_lineage_types": {
+      "MESH": 77,
+      "CURVE": 1
+    },
+    "visible_renderable_objects": 86,
+    "hidden_proxy_objects": 5,
+    "materials_count": 23,
+    "collections": [
+      {
+        "name": "00_ASSEMBLY",
+        "objects": 1,
+        "children": []
+      },
+      {
+        "name": "01_GLASS",
+        "objects": 2,
+        "children": []
+      },
+      {
+        "name": "02_ELECTRODES",
+        "objects": 4,
+        "children": []
+      },
+      {
+        "name": "03_LCD_CONTROL",
+        "objects": 9,
+        "children": []
+      },
+      {
+        "name": "04_PCB_MCU",
+        "objects": 26,
+        "children": []
+      },
+      {
+        "name": "05_LOAD_CELLS",
+        "objects": 28,
+        "children": []
+      },
+      {
+        "name": "06_ABS_HOUSING",
+        "objects": 1,
+        "children": []
+      },
+      {
+        "name": "07_FEET_FASTENERS",
+        "objects": 8,
+        "children": []
+      },
+      {
+        "name": "09_RIGID_TWIN__technical_reference__HIDDEN_FROM_RENDER",
+        "objects": 5,
+        "children": []
+      },
+      {
+        "name": "90_STUDIO",
+        "objects": 1,
+        "children": []
+      },
+      {
+        "name": "91_LIGHTING",
+        "objects": 5,
+        "children": []
+      },
+      {
+        "name": "92_CAMERA",
+        "objects": 1,
+        "children": []
+      },
+      {
+        "name": "93_RIGID_SIM_TWIN",
+        "objects": 0,
+        "children": []
+      }
+    ],
+    "texture_image_datablocks": 0,
+    "external_libraries": 0,
+    "details_files": [
+      "object_inventory.csv",
+      "BOM.csv",
+      "03_cache/5656_inventory.json"
+    ]
+  },
+  "render": {
+    "engine": "CYCLES",
+    "device": "OPTIX GPU (NVIDIA GeForce RTX 5060 Laptop GPU, 8 GB class)",
+    "samples_per_pixel": 96,
+    "denoiser": "OPENIMAGEDENOISE",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "resolution_percentage": 100,
+    "fps": 24.0,
+    "duration_s": 12.0,
+    "frame_start": 1,
+    "frame_end": 288,
+    "file_format": "PNG",
+    "color_mode": "RGB",
+    "bit_depth_per_channel": 16,
+    "color_management": {
+      "view_transform": "AgX",
+      "look": "AgX - Medium High Contrast",
+      "exposure": -0.6499999761581421,
+      "gamma": 1.0
+    },
+    "camera": "CAM_Product_OneTake",
+    "official_lens_mm": 58.0,
+    "renderable_cameras": 1,
+    "path_pattern": "04_render/shot_01/5656_%04d.png",
+    "finished_frames": 288,
+    "frames_qa": {
+      "count": 288,
+      "first": 1,
+      "last": 288,
+      "all_valid_png_ihdr_1920x1080_rgb16": true,
+      "all_crc_verified": true,
+      "total_bytes": 1845853638,
+      "render_seconds_sum_of_frame_renders": 1858.246,
+      "render_seconds_min": 4.477,
+      "render_seconds_max": 70.789,
+      "render_ledger_rows": 288,
+      "render_log_has_completion": true,
+      "min_bytes": 5419906,
+      "max_bytes": 7277106
+    },
+    "frame_checksum_list": "04_render/frame_checksums.sha256"
+  },
+  "video": {
+    "file": "07_output/5656_final_1080p24_h264.mp4",
+    "bytes": 5015743,
+    "sha256": "5fdde1272e8f406772e92a85bc15deb2794a2295e47e2a91f85ee2b57c770271",
+    "format": "mov,mp4,m4a,3gp,3g2,mj2",
+    "duration_s": 12.0,
+    "width": 1920,
+    "height": 1080,
+    "codec": "h264",
+    "profile": "High",
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "24/1",
+    "avg_frame_rate": "24/1",
+    "nb_frames": 288,
+    "color_space": "bt709",
+    "color_transfer": "iec61966-2-1",
+    "color_primaries": "bt709",
+    "color_range": "tv",
+    "bit_rate": 3343828,
+    "audio_streams": 0,
+    "note": "由正式16-bit PNG序列经libx264 crf16编码，静音。"
+  },
+  "preview": {
+    "file": "08_preview/5656_preview_lowbitrate_960x540.mp4",
+    "bytes": 348026,
+    "sha256": "2ea37faea65218812cc27dcc77e633aa3ed86a82aa28de8865315c34f9c3266d",
+    "width": 960,
+    "height": 540,
+    "codec": "h264",
+    "pix_fmt": "yuv420p",
+    "nb_frames": 288,
+    "duration_s": 12.0,
+    "bit_rate": 232017,
+    "note": "低码率共享预览，非正式母版；正式母版见07_output。"
+  },
+  "v2_mp4_alignment": {
+    "audit_file": "03_cache/v2_mp4_fullres_psnr_audit.json",
+    "decoded_frames": 288,
+    "source_frames": 288,
+    "exact_same_index_matches": 288,
+    "mismatches": [],
+    "metric": "full-resolution 1920x1080 RGB24 PSNR = 10*log10(255^2/MSE) over 6,220,800 samples; higher is better; decoded frame n is ranked against all 288 v2 source frames (1-based source frame = n0+1)",
+    "ranking_method": "288x288 full-resolution float32 dot-product score matrix (chunked GEMM) for all pairs; per decoded frame, exact direct-difference full-resolution MSE/PSNR recomputed for approx top-12 candidates + same index + immediate neighbours; exact candidates sorted by MSE",
+    "same_index_psnr_db_min": 42.3663,
+    "same_index_psnr_db_mean": 42.9575,
+    "same_index_psnr_db_max": 43.5534,
+    "margin_to_second_db_min": 0.1907,
+    "margin_to_second_db_mean": 13.1171,
+    "exact_extract": {
+      "ok_count": 16,
+      "total": 16,
+      "method": "ffmpeg -vf select=eq(n\\,k) -frames:v 1 -> rgb24 raw; byte-identical to sequential decode frame k; PSNR vs same-index source and neighbours"
+    },
+    "legacy_96x54_downsample_audit": {
+      "file": "03_cache/v2_mp4_alignment_audit_legacy_96x54.json",
+      "sha256": "a05413d03bb3b248b1f654ceff75a54e5dc55df7cb64bcbeb6cc571ecacd752a",
+      "exact_same_index_matches": 285,
+      "decoded_frames": 288,
+      "mismatches": [
+        {
+          "decoded_n0": 2,
+          "expected_frame_from_index": 3,
+          "best_source_frame": 2,
+          "best_mse": 4.6889,
+          "same_index_mse": 4.7067
+        },
+        {
+          "decoded_n0": 24,
+          "expected_frame_from_index": 25,
+          "best_source_frame": 24,
+          "best_mse": 4.898,
+          "same_index_mse": 4.9086
+        },
+        {
+          "decoded_n0": 203,
+          "expected_frame_from_index": 204,
+          "best_source_frame": 205,
+          "best_mse": 3.6369,
+          "same_index_mse": 3.6458
+        }
+      ],
+      "note": "原始96x54降采样RGB MSE审计记录，文件与数字未改；285/288，3帧(n0=2,24,203)为降采样近邻歧义，全分辨率PSNR下同序号源帧均为唯一最高。"
+    }
+  },
+  "rigid_bake": {
+    "status": "BAKED_IN_FILE_POINT_CACHE_VERIFIED_FRESH_REOPEN",
+    "solver": "Blender Bullet rigid body (RigidBodyWorld)",
+    "sim_start_frame": 252,
+    "sim_end_frame": 288,
+    "is_baked_fresh_reopen": true,
+    "use_disk_cache": false,
+    "cache_location": "in-file point cache inside 01_project/5656_final.blend; no separate blendcache_* directory",
+    "time_scale": 0.15,
+    "restitution": 0.62,
+    "proxies": [
+      {
+        "name": "TWIN_Ground_Passive_Contact",
+        "rigid_type": "PASSIVE",
+        "mass": 1.0,
+        "restitution": 0.6200000047683716
+      },
+      {
+        "name": "TWIN_LoadCell_Rigid_FL",
+        "rigid_type": "ACTIVE",
+        "mass": 0.11999999731779099,
+        "restitution": 0.6200000047683716
+      },
+      {
+        "name": "TWIN_LoadCell_Rigid_FR",
+        "rigid_type": "ACTIVE",
+        "mass": 0.11999999731779099,
+        "restitution": 0.6200000047683716
+      },
+      {
+        "name": "TWIN_LoadCell_Rigid_RL",
+        "rigid_type": "ACTIVE",
+        "mass": 0.11999999731779099,
+        "restitution": 0.6200000047683716
+      },
+      {
+        "name": "TWIN_LoadCell_Rigid_RR",
+        "rigid_type": "ACTIVE",
+        "mass": 0.11999999731779099,
+        "restitution": 0.6200000047683716
+      }
+    ],
+    "proxy_initial_clearance_m": 0.05,
+    "settled_reference_mean_z_m": 0.0075,
+    "start_reference_mean_z_m": 0.057500001043081284,
+    "settle_deadband_normalized": 0.01,
+    "visible_floor_top_z_m": -4.995e-05,
+    "visible_root_drive": "frames252–288 sampled from baked mean COM height and attenuated mean tilt; normalized height remapped to authored visible floor top; measured non-negative contact-safety lift only on frames270–277 keeps tilted rubber feet at/above floor; zero lift from latch frame278; root z=-0.00005m and zero rotation locked 278–288",
+    "root_z_samples_m": {
+      "1": 0.0,
+      "49": 0.0,
+      "86": 0.06258111,
+      "145": 0.075,
+      "217": 0.075,
+      "246": 0.075,
+      "252": 0.075,
+      "260": 0.05656184,
+      "263": 0.04016451,
+      "268": 0.0013488,
+      "272": 0.00378608,
+      "276": 0.00216599,
+      "277": 0.00157566,
+      "278": -5e-05,
+      "283": -5e-05,
+      "288": -5e-05
+    },
+    "final_rest_constant_283_288": true,
+    "final_rest_locked_from_278": true,
+    "root_z_rest_278_288_m": [
+      -5e-05,
+      -5e-05
+    ],
+    "final_rest_foot_clearance_278_288_m": [
+      0.0,
+      0.0
+    ],
+    "foot_contact_audit": {
+      "tracked_feet": [
+        "Foot_Rubber_FL",
+        "Foot_Rubber_FR",
+        "Foot_Rubber_RL",
+        "Foot_Rubber_RR"
+      ],
+      "definition": "min world-space evaluated vertex Z of the four visible rubber feet minus authored floor top Z; zero means touching, positive means airborne",
+      "start_hover_clearance_m": {
+        "1": 5e-05,
+        "49": 5e-05,
+        "86": 0.06263111,
+        "145": 0.07505,
+        "217": 0.07505,
+        "252": 0.07427978,
+        "263": 0.03944429,
+        "268": 0.00062858,
+        "270": 0.0,
+        "272": 0.0,
+        "276": 0.0,
+        "277": 0.0,
+        "278": 0.0,
+        "283": 0.0,
+        "288": 0.0
+      },
+      "min_clearance_all_frames_m": 0.0,
+      "min_root_rot_abs_rest_278_288_rad": 0.0,
+      "max_root_rot_abs_rest_278_288_rad": 0.0
+    },
+    "contact_safety_guard": {
+      "kind": "non-negative upward lift to keep evaluated rubber-foot vertices at or above authored floor plane",
+      "max_lift_m": 0.00022022557333111763,
+      "lifted_frames": [
+        270,
+        271,
+        272,
+        273,
+        274,
+        275,
+        276,
+        277
+      ],
+      "lift_m_by_frame": {
+        "270": 5.538706555962562e-05,
+        "271": 0.00014919892656616867,
+        "272": 0.00020699683465063572,
+        "273": 0.00022022557333111763,
+        "274": 0.00019824446882121265,
+        "275": 0.00015229007350280881,
+        "276": 0.0001017606433480978,
+        "277": 4.98687173705548e-05
+      },
+      "min_contact_clearance_after_guard_m": -3.5162083804367783e-10
+    },
+    "camera_z_samples_m": {
+      "1": 0.209,
+      "49": 0.209,
+      "86": 0.4,
+      "145": 0.458,
+      "181": 0.433,
+      "217": 0.408,
+      "238": 0.4,
+      "250": 0.385,
+      "254": 0.37,
+      "258": 0.335,
+      "263": 0.285,
+      "270": 0.225,
+      "278": 0.192,
+      "288": 0.191
+    },
+    "camera_6_to_9s_measured": {
+      "frames_inclusive": [
+        145,
+        217
+      ],
+      "z_start_m": 0.458,
+      "z_end_m": 0.408,
+      "descent_m": -0.05,
+      "max_one_frame_drop_m": 0.00109,
+      "strictly_descending_every_frame": true
+    },
+    "evidence_files": [
+      "03_cache/5656_bake_audit.json",
+      "03_cache/5656_rigid_samples.json",
+      "03_cache/final_blend_audit.json",
+      "03_cache/5656_v2_rework_audit.json"
+    ]
+  },
+  "v2_electrode_and_attachment": {
+    "electrode_uniform_finish": {
+      "material": "M_ELECTRODE_BRUSHED",
+      "finish_property": "uniform low-metallic satin champagne finish",
+      "principled_inputs": {
+        "Base Color": {
+          "value": [
+            0.72,
+            0.61,
+            0.47,
+            1.0
+          ],
+          "links": 0
+        },
+        "Metallic": {
+          "value": 0.18,
+          "links": 0
+        },
+        "Roughness": {
+          "value": 0.48,
+          "links": 0
+        },
+        "Anisotropic": {
+          "value": 0.0,
+          "links": 0
+        },
+        "Specular IOR Level": {
+          "value": 0.22,
+          "links": 0
+        },
+        "Normal": {
+          "value": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "links": 0
+        }
+      },
+      "electrode_objects": {
+        "Electrode_01_FL": [
+          "M_ELECTRODE_BRUSHED"
+        ],
+        "Electrode_02_FR": [
+          "M_ELECTRODE_BRUSHED"
+        ],
+        "Electrode_03_RL": [
+          "M_ELECTRODE_BRUSHED"
+        ],
+        "Electrode_04_RR": [
+          "M_ELECTRODE_BRUSHED"
+        ]
+      },
+      "all_four_meshes_share_same_material": true,
+      "all_optical_micro_links_removed": true,
+      "anisotropy_zero": true
+    },
+    "attached_layer_rigidity": {
+      "method": "root-inverse * evaluated part world matrix translation, all 288 evaluated frames",
+      "physical_tolerance_m": 1e-06,
+      "parts": {
+        "Fastener_Steel_FL": {
+          "frames_checked": 288,
+          "distinct_positions_in_root_at_1um": 1,
+          "root_local_xyz_m": [
+            -0.104,
+            -0.104,
+            0.0032
+          ],
+          "local_xyz_raw_span_m": {
+            "x": 1.4901e-08,
+            "y": 2.2352e-08,
+            "z": 1.4901e-08
+          },
+          "local_z_span_m": 1.4901161193847656e-08,
+          "within_1um_fixed_to_root_all_frames": true
+        },
+        "Fastener_Steel_FR": {
+          "frames_checked": 288,
+          "distinct_positions_in_root_at_1um": 1,
+          "root_local_xyz_m": [
+            0.104,
+            -0.104,
+            0.0032
+          ],
+          "local_xyz_raw_span_m": {
+            "x": 7.451e-09,
+            "y": 2.2352e-08,
+            "z": 1.4901e-08
+          },
+          "local_z_span_m": 1.4901161193847656e-08,
+          "within_1um_fixed_to_root_all_frames": true
+        },
+        "Fastener_Steel_RL": {
+          "frames_checked": 288,
+          "distinct_positions_in_root_at_1um": 1,
+          "root_local_xyz_m": [
+            -0.104,
+            0.104,
+            0.0032
+          ],
+          "local_xyz_raw_span_m": {
+            "x": 1.4901e-08,
+            "y": 1.4901e-08,
+            "z": 7.451e-09
+          },
+          "local_z_span_m": 7.450580596923828e-09,
+          "within_1um_fixed_to_root_all_frames": true
+        },
+        "Fastener_Steel_RR": {
+          "frames_checked": 288,
+          "distinct_positions_in_root_at_1um": 1,
+          "root_local_xyz_m": [
+            0.104,
+            0.104,
+            0.0032
+          ],
+          "local_xyz_raw_span_m": {
+            "x": 7.451e-09,
+            "y": 2.2352e-08,
+            "z": 7.451e-09
+          },
+          "local_z_span_m": 7.450580596923828e-09,
+          "within_1um_fixed_to_root_all_frames": true
+        },
+        "Foot_Rubber_FL": {
+          "frames_checked": 288,
+          "distinct_positions_in_root_at_1um": 1,
+          "root_local_xyz_m": [
+            -0.104,
+            -0.104,
+            0.004
+          ],
+          "local_xyz_raw_span_m": {
+            "x": 1.4901e-08,
+            "y": 1.4901e-08,
+            "z": 8.382e-09
+          },
+          "local_z_span_m": 8.381903171539307e-09,
+          "within_1um_fixed_to_root_all_frames": true
+        },
+        "Foot_Rubber_FR": {
+          "frames_checked": 288,
+          "distinct_positions_in_root_at_1um": 1,
+          "root_local_xyz_m": [
+            0.104,
+            -0.104,
+            0.004
+          ],
+          "local_xyz_raw_span_m": {
+            "x": 1.4901e-08,
+            "y": 2.2352e-08,
+            "z": 1.4901e-08
+          },
+          "local_z_span_m": 1.4901161193847656e-08,
+          "within_1um_fixed_to_root_all_frames": true
+        },
+        "Foot_Rubber_RL": {
+          "frames_checked": 288,
+          "distinct_positions_in_root_at_1um": 1,
+          "root_local_xyz_m": [
+            -0.104,
+            0.104,
+            0.004
+          ],
+          "local_xyz_raw_span_m": {
+            "x": 1.4901e-08,
+            "y": 1.4901e-08,
+            "z": 1.4901e-08
+          },
+          "local_z_span_m": 1.4901161193847656e-08,
+          "within_1um_fixed_to_root_all_frames": true
+        },
+        "Foot_Rubber_RR": {
+          "frames_checked": 288,
+          "distinct_positions_in_root_at_1um": 1,
+          "root_local_xyz_m": [
+            0.104,
+            0.104,
+            0.004
+          ],
+          "local_xyz_raw_span_m": {
+            "x": 7.451e-09,
+            "y": 2.2352e-08,
+            "z": 1.4901e-08
+          },
+          "local_z_span_m": 1.4901161193847656e-08,
+          "within_1um_fixed_to_root_all_frames": true
+        }
+      },
+      "all_eight_fixed_within_tolerance": true
+    }
+  },
+  "motion_provenance": {
+    "frames_1_251": "Authored editable keyframes for camera, product root hover and children axial explode/hover/return. Not claimed as physics.",
+    "frames_252_288": "Visible root translation/rotation driven by real baked Bullet proxy samples; child-layer return transforms remain authored keys. Called 刚体烘焙驱动段, not a fully simulated rigid product.",
+    "return_windows_frame_ranges": {
+      "GLASS": [
+        49,
+        88,
+        250,
+        275
+      ],
+      "ELECTRODES": [
+        64,
+        102,
+        238,
+        263
+      ],
+      "LCD": [
+        78,
+        115,
+        230,
+        255
+      ],
+      "PCB": [
+        92,
+        127,
+        222,
+        246
+      ],
+      "SENSORS": [
+        105,
+        138,
+        217,
+        241
+      ],
+      "FEET": [
+        116,
+        141,
+        217,
+        244
+      ],
+      "FASTENERS": [
+        121,
+        145,
+        217,
+        247
+      ],
+      "HOUSING": [
+        49,
+        49,
+        276,
+        276
+      ]
+    },
+    "layer_peak_offsets_m": {
+      "GLASS": 0.255,
+      "ELECTRODES": 0.205,
+      "LCD": 0.155,
+      "PCB": 0.092,
+      "SENSORS": 0.04,
+      "HOUSING": 0.0,
+      "FEET": 0.0,
+      "FASTENERS": 0.0
+    },
+    "v2_attached_layers_disclosure": "FEET与FASTENERS曾有独立动画轨道和向下爆炸位移；v2有效位移改为0并逐帧重建为本地装配常量，8件均在根局部坐标内固定（1µm容差），随根整体悬停/回落；不再向下飘散。",
+    "root_hover_z_m": 0.075,
+    "root_rest_lock_z_m": -5e-05,
+    "camera_descent_disclosure": "v2：6–9s（帧145–217）同一相机弧移且Z从0.458m逐帧严格下降到0.408m（最大单帧降1.09mm，总50mm）；217后继续向收镜位下降至288帧0.191m。来自最终工程实测采样，不是字面推测。",
+    "v2_contact_guard_disclosure": "270–277帧衰减倾角下，逐帧对四只橡胶脚垫网格最低世界Z实测，只施加最小非负上移使最低顶点不低于地面，最大0.2202mm；这段根高度=烘焙采样映射值+保护抬升，倾角保持采样衰减值。278帧锁定后无需抬升。",
+    "v2_electrode_disclosure": "四片共用同一程序化材质，旧各向异性/粗糙度与法线微纹已去除，颜色来自低金属缎面与影棚照明；展开帧外观一致，不冒称整机各视角像素相同。",
+    "note": "刚体代理与关键帧混合方案是原创技术动画，不等同整机碰撞/结构仿真，不冒称所有零件都由物理求解。"
+  },
+  "shot": {
+    "count": 1,
+    "cuts": 0,
+    "shot_id": "SHOT_01",
+    "description_zh": "暖中性灰影棚单镜：英雄推近→逐层轴向分解→悬停弧移→回落贴合/刚体代理落稳→LCD点亮收镜。"
+  },
+  "previews": {
+    "first_mid_last_contact_sheet": "08_preview/5656_contact_sheet_first_mid_last.jpg",
+    "nine_arc_contact_sheet": "08_preview/5656_contact_sheet_arc.jpg",
+    "same_frame_compare": "08_preview/5656_sameframe_compare.jpg",
+    "low_bitrate_mp4": "08_preview/5656_preview_lowbitrate_960x540.mp4"
+  },
+  "same_frame_recheck": {
+    "frame": 145,
+    "official_file": "04_render/shot_01/5656_0145.png",
+    "official_sha256": "40bab1efec46dbc132c5572827bc1638a7bdf06c144cb5ee6c5a670e07edb199",
+    "rerender_sha256": "f69dee0644e20fca290f24502454678d385397018ea576f4780268787f5a0a33",
+    "bytes_identical": false,
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples_per_pixel": 96,
+    "engine": "Cycles GPU OptiX + OpenImageDenoise",
+    "ffmpeg_psnr_average": "115.852519",
+    "computed_psnr_db": 115.8525,
+    "max_abs_16bit_sample_diff": 1,
+    "mean_abs_16bit_sample_diff": 0.011160783,
+    "differing_16bit_samples": 69429,
+    "total_16bit_samples": 6220800,
+    "percentage_differing_samples": 1.11607832,
+    "note": "正式帧来自完整 1–288 帧渲染；复渲是同一最终工程另起独立 Blender 进程仅渲染第145帧。渲染器非逐位确定，逐位哈希可能不同；按逐样本计算并给出 PSNR。"
+  },
+  "audio": {
+    "status": "none_by_design",
+    "tracks": [],
+    "note": "按提案06_audio无独立音轨则留空；成片无声，不虚报配音/配乐。"
+  },
+  "external_edit_project": {
+    "status": "not_applicable_by_design",
+    "note": "制作与合成全部在Blender工程完成；FFmpeg仅把正式PNG序列编码为H.264，不提供外部剪辑工程。"
+  },
+  "directories": {
+    "01_project": "原生最终工程（含材质/集合/相机/动画/内嵌烘焙缓存）",
+    "02_assets": "脚本与原创资源/BOM说明",
+    "03_cache": "烘焙结果JSON与复开核验；缓存内嵌于工程",
+    "04_render": "shot_01正式288帧PNG16、渲染台账与校验和",
+    "05_edit": "留空：无外部NLE工程",
+    "06_audio": "留空：无音轨",
+    "07_output": "正式H.264成片",
+    "08_preview": "首/中/尾及全流程联系表、低码率预览、同帧复渲核对图与JSON"
+  },
+  "rights_file": "RIGHTS_AND_LICENSES.md",
+  "files_sha256": {
+    "01_project/5656_final.blend": "db65ee1d9f5e46dd81acd7dbeeadd57cdd17afe8fac12664890f77df1df15e45",
+    "02_assets/README_原创资源与BOM.md": "0dd04f6e9043304fd8adbdfd6b3923723f7637ccb4dd149ab58aabc6e2e2d791",
+    "02_assets/scripts/audit_final_blend.py": "b3e8ea305d4dda680d7be570db098c077c462c9248b87ba5c8c09ab56d0ae03d",
+    "02_assets/scripts/audit_old_mp4_alignment.py": "dce34f5090e968fd94cacd5b3347e7b35f4833d5b0fcd32055c7636397be13ea",
+    "02_assets/scripts/audit_v2_mp4_alignment.py": "b3037b513123bf5bf8ed79d7a5d06eebc49a6b2536669a1a627510dda2e2755c",
+    "02_assets/scripts/audit_v2_mp4_fullres_psnr.py": "3a89434cd7b7dbba24e8d85ebe5d6fc72aa26b4f25e97b553645c23a69731912",
+    "02_assets/scripts/build_scale_scene.py": "99b0806c4419cfdb84d564c820af0859575b057c5382d5cd3fc03c9fb4aa97ae",
+    "02_assets/scripts/check_framing.py": "016cfa44efede917a77ba4977d1b24c1b69f46821210a0941cb3cc35fff79a27",
+    "02_assets/scripts/export_inventory.py": "17f7c19203eddbde223bb6d20edd32264b1f22e1dbf5599d1cfe287a498a9613",
+    "02_assets/scripts/finalize_sim_and_publish.py": "b20c33a647bfb75897436bcea290db74c4c51cbb576bd597e4f51e22db172427",
+    "02_assets/scripts/package_delivery.py": "f5f170309355974ef9ed75416ab33c2574c9f48fcfc90eb55bcf83ea1b8fd4b2",
+    "02_assets/scripts/probe_v1_issues.py": "94934868c084ffcffdb9d606e32520a475a43518708f2cd5840d78a61aeabb0c",
+    "02_assets/scripts/render_animation.py": "5f2c8b53d0024799f2962db3e844cafce5779925568888abb51bb57b5ac5fe22",
+    "02_assets/scripts/render_stills.py": "b58c68307cf09bece842da32c884b1964902d51546407017c11d38ea13814725",
+    "02_assets/scripts/rework_v2_look.py": "1bfbab5a33403f5e55b41662f00faa863346dd4086fca5cccb9ecc77749eef5c",
+    "02_assets/scripts/scale_anim.py": "8bd6b671ff6d7e57fefef00b49696f8cbade45dbc12a641b131b78a0056c22e8",
+    "02_assets/scripts/scale_geometry.py": "b79e4b69a1dc30c47133e22d1cb7f99b009f5d2d36bdfcbda7e3f6316ec460ee",
+    "02_assets/scripts/scale_materials.py": "4ce6a391c1dcca909ba0ca78b7aee721617e6c2e07149ef6437073976f318f79",
+    "03_cache/5656_bake_audit.json": "b4f41e2d1839950f7a4aa3ff1fb8ac83aa17b379bfe9a7d103acc5bb7e67ad4f",
+    "03_cache/5656_inventory.json": "04d2e1e2b7e8eb8eb23e039bb0a37d94e5b53aa0046676030d9f2c87d0bc8450",
+    "03_cache/5656_rigid_samples.json": "265d027964c76f9e3c7a7fdd4d2f74eeb5d24609b9793ea28a1c77c10237f3fa",
+    "03_cache/5656_v2_rework_audit.json": "cb9ab0568b2d586f1709b34ba98b21257336c5aa40475b2761019033eb19e778",
+    "03_cache/README_CACHE_烘焙说明.md": "c25ee4bb97de0fa51455619839e9aab7fd3b7e4ab2f6406846ac4dced3d1b0e9",
+    "03_cache/final_blend_audit.json": "d4c986623eef46960492a0f5e35d9455c1310e116753997c1be1f29407279aff",
+    "03_cache/v2_mp4_alignment_audit_legacy_96x54.json": "a05413d03bb3b248b1f654ceff75a54e5dc55df7cb64bcbeb6cc571ecacd752a",
+    "03_cache/v2_mp4_fullres_psnr_audit.json": "678e0f57e076a59f6bd17ea3411ad478f54369ac7e10cc727afe0632196ef77b",
+    "03_cache/v2_mp4_fullres_psnr_audit.stdout.txt": "f708a7dab0c37c80be7c66540fd27e8b9beb6bafe5a9f0633bd214d6e2849929",
+    "04_render/frame_checksums.sha256": "6cb85bad551608de406a075586bb027c31182aed3047267e12fcbbf8c5480ca3",
+    "04_render/shot_01/5656_0001.png": "d9dbce1d699619c970f711437d5b555ff574f7ed7f874badca545bf47ace915c",
+    "04_render/shot_01/5656_0002.png": "cd6f897dd21b049ee00acc0f839a3bf8152f467d26f5eee12d40bed236eaad73",
+    "04_render/shot_01/5656_0003.png": "93db056ca5f89ed72916349187b5a2a24af1f6253cec55b1c83181ee7568c343",
+    "04_render/shot_01/5656_0004.png": "b3063ef31f1c255c9e9bf5f66e1a75f54ac6c10eb212715aeee10f60f7f14da0",
+    "04_render/shot_01/5656_0005.png": "6e95db8dd4590b87dd9c807ab84b9afff702f537634ebebd3fc197696c6fa689",
+    "04_render/shot_01/5656_0006.png": "89082473c48c4dcef9941324bf109638d149633962ccc8fee81ac7bf590b4162",
+    "04_render/shot_01/5656_0007.png": "7fcb08cdd9abfa3d314a4e8449692450523c7a8a31ef57573af02c499d7b6876",
+    "04_render/shot_01/5656_0008.png": "dc1adcacefe1b41286bc3357050f2aee4253f5a9b78584f2ba88022008947346",
+    "04_render/shot_01/5656_0009.png": "7c71206ea3c0fae86bcba09c35da7e9e59cf828031dac938149ef63a90e1c9b0",
+    "04_render/shot_01/5656_0010.png": "52c106c87e514ac81147558344e9a8970912b1b0735015f89a8f1f680656206d",
+    "04_render/shot_01/5656_0011.png": "d1fac80486065d8d6ff4f8c2b13ddd7f5c04bf9355b6e9093f0795e9d2649946",
+    "04_render/shot_01/5656_0012.png": "c72591033ee85b8c614832e5afe75e60ce9292503592121215af4e505765d39e",
+    "04_render/shot_01/5656_0013.png": "b743b903e6d5e0ab4ebd2c66ac91bb402b2eb217fe020529a120c3106f44a0eb",
+    "04_render/shot_01/5656_0014.png": "d366a14cde64fb98f6a6150ea811f5b2d02671aea6838d8d60faa2e4344ef416",
+    "04_render/shot_01/5656_0015.png": "363d71ff23558371788ab63318951fdf9ccc4d200aa3c1d8e6bebd97502b3cb2",
+    "04_render/shot_01/5656_0016.png": "bbe83b95a0fd6e5d5f448e96b87c9db50458590fcd61785cd3ee3b84607d3315",
+    "04_render/shot_01/5656_0017.png": "cc1b9d8dcb32861dd8c4e02f5f3b8bd024c0e0de3a485f850dba6680bf71e92b",
+    "04_render/shot_01/5656_0018.png": "258a4a8bc9450d06ff8defbb6bcd7451cfd5ca19a86bc3a55297f367841d5267",
+    "04_render/shot_01/5656_0019.png": "51f04a055dc739febb42e99e986a68960b0abd19840de1e58366f5eb67f6984b",
+    "04_render/shot_01/5656_0020.png": "3ef78835a84f74544b3a6248d1241eb9000802f3cb6d359fa175f3f2a41a4f69",
+    "04_render/shot_01/5656_0021.png": "53c4fb3ff19d831db196b3b8ed108eed2403040250857d248a2cdbcd46a7760f",
+    "04_render/shot_01/5656_0022.png": "35833e71d3eed927326b962cbd55d0ad1d5ca7aa62c8f297fcbf582869ed370a",
+    "04_render/shot_01/5656_0023.png": "3dd592c3e4d72f2634c8208abf22953c1e79aaaa1ff0ea60dac1bdb51192af40",
+    "04_render/shot_01/5656_0024.png": "e1bafa922ee4439e1882822adc7e8432d421269db68bee3f275e8f08881f38ab",
+    "04_render/shot_01/5656_0025.png": "4264765123116533f2bbf03be51301227142a349e86bb45dea1fe445a756ab0e",
+    "04_render/shot_01/5656_0026.png": "fc3e44a43fa79d13c2ef0f12238c6d1b92be3b4b25786c73203d62e24c6321c2",
+    "04_render/shot_01/5656_0027.png": "4d35fc39abe3150d30810b10c3982b7b5802491fa267a8c759784e77f959dba5",
+    "04_render/shot_01/5656_0028.png": "1ce03292ac882f86983ab0414ab89344f748f5f285cc9afc4e21ba1aad11f768",
+    "04_render/shot_01/5656_0029.png": "c6ec66b0cbd6212652f73fb90aa8dade57a3bd5dc1c20d8f3d603bae3bda793e",
+    "04_render/shot_01/5656_0030.png": "27d45079f1ff9e38b24468b86add53dee64e552eb39532e3d43d1cfcc7e2c646",
+    "04_render/shot_01/5656_0031.png": "e654c5816f6f63aa258ee758505f0b1a81656d84c9b54b308c1c869c4292d600",
+    "04_render/shot_01/5656_0032.png": "92cc05ad46d9aed0898c82bfce65b51e9dc3c245c4ff57d45dcdb17c9957b078",
+    "04_render/shot_01/5656_0033.png": "3d8916edc7640cca9fffbc7aabc8691d08c4197fa11e3e19bfa231d2f1b25069",
+    "04_render/shot_01/5656_0034.png": "7dc91b77dc44a0a8fd29109247521c1c184a08b7f21ce20eeaf4cf08e9acce06",
+    "04_render/shot_01/5656_0035.png": "3680b0508c49d96e2f214844f1ff1df41755248f05d818ccd36b83d9008fcd35",
+    "04_render/shot_01/5656_0036.png": "dfb44242f9bd96b67bddd725da12b33e34988d4bba43754f62d6e8d816431f08",
+    "04_render/shot_01/5656_0037.png": "11a3dc0b6300e79e4b1a9695114f4e4186aaac8f19b94aa36c818b84487a5527",
+    "04_render/shot_01/5656_0038.png": "242dfdd27e600156eccf2c6ca27dd18a7a2b30c11726bf6d99088a97041f156d",
+    "04_render/shot_01/5656_0039.png": "e0867aeef48b23691da3f353157613727fe667663d774d8595fff2dc4900b8e5",
+    "04_render/shot_01/5656_0040.png": "dfcddb9719c8dba2b3c196ed7ae678e120367d86a089aebc7c956c0185c513a6",
+    "04_render/shot_01/5656_0041.png": "82ea9189ab111e2a31f7284dd799a6d2dc12c2974ce3c55e8ba9704be4262e1c",
+    "04_render/shot_01/5656_0042.png": "44ba8f377f60630f638ee18db60f3880fa44c65c1d036b49eed2c0ec16c48f62",
+    "04_render/shot_01/5656_0043.png": "a530e9e99075773a6804fbeb3082d0e2e7250755e92016b40d518482ff4a14f7",
+    "04_render/shot_01/5656_0044.png": "0be162a50276d0dcec85594f5377368867c433e44fef75a413552f4e921457ae",
+    "04_render/shot_01/5656_0045.png": "fe903146ee5056c006d3dda2060c7397db1b79cbb2903232c84c01958bc6e5d5",
+    "04_render/shot_01/5656_0046.png": "d90ba4c9e6ef0d342ef458222a29eced5e03a0ed8fb95679727c3d047182bbba",
+    "04_render/shot_01/5656_0047.png": "2de84334cb067492327806ce0d4b59e9a84417f850d80dbaa38a4d3f1678dec9",
+    "04_render/shot_01/5656_0048.png": "0adbb7534010753a7d3ae44805d95b89e8582ab4691a9c5e274058919d552f2f",
+    "04_render/shot_01/5656_0049.png": "1056e96b09597cce35352a26d68dfb8726741c997d4a1e85ca0a8cbd10af17e1",
+    "04_render/shot_01/5656_0050.png": "54a31c2f1461915d22adfe77f2efd8eda9093df5261cf9daecc2cc6aa1028b37",
+    "04_render/shot_01/5656_0051.png": "042b3fd7b047b25a24c81cca86aca35b73c45182d0d35571bfcde65972a7a96c",
+    "04_render/shot_01/5656_0052.png": "9f1cb13ce36f9994911fd4ef52073c2662bfd56461d57f28f407de4c267f9a0a",
+    "04_render/shot_01/5656_0053.png": "68c7f4857de8ec146f45c1e5e8580bce019a435cae527282ede7a9ca69d04566",
+    "04_render/shot_01/5656_0054.png": "53d6b4e97aec47d15d6ef280edc0a6709b9b30b271e22937a791ff142edca9f9",
+    "04_render/shot_01/5656_0055.png": "72ad6034ee45c81b4a19a57d7ef3fc806bd72a747483156792c73c04ed09e60f",
+    "04_render/shot_01/5656_0056.png": "1e8466126c927136952bdb18f35d4224f039d27ded3bba79ae0f4514d7384ba2",
+    "04_render/shot_01/5656_0057.png": "3e0d0189824534abe3f5d29ca21ac870c0a7c846ebd81c9df405928cd6d23b4b",
+    "04_render/shot_01/5656_0058.png": "49235521c01d12ec902fe260766a57be68cdc2c6a601e8b55271cd9358bd547c",
+    "04_render/shot_01/5656_0059.png": "97e120eeee0441d7f217bcc5e1c42ee6b74833ac57857c115f77c1805a7e9134",
+    "04_render/shot_01/5656_0060.png": "7dee19e31e63975b905acf1f1cabe60d1c0795eed0fe805a441df54469bf2b97",
+    "04_render/shot_01/5656_0061.png": "a7aa75925a6bb948cdad3d9a053dc170bf7a8a5356be72ff859cec471da38273",
+    "04_render/shot_01/5656_0062.png": "1a012ac7f2ea3797c034deb418b2a82aeabca6b46080406838562bcb2771bedb",
+    "04_render/shot_01/5656_0063.png": "55e8ac7951badfed228778f17a8cf293330405115c3fcd9add9dd0d267acc5f0",
+    "04_render/shot_01/5656_0064.png": "fc4627cf25b9343899ee22b8e8186fa38a0860531f91bf8466bb476fadfaf1cd",
+    "04_render/shot_01/5656_0065.png": "ed58d58a01382d20d82f9f4f2e6f385f56fab8d295668dfa8439c3bb940f8d00",
+    "04_render/shot_01/5656_0066.png": "6819ae2450ca365901f1b95a1a17c8ef823e93c5cd6643be6e176ab369770091",
+    "04_render/shot_01/5656_0067.png": "fe347adaa0cba5c3221afbf7af218ce9c733819650d034fe43ca8532ba7ec04a",
+    "04_render/shot_01/5656_0068.png": "0bfa008e2b587565859004865c59c47684374680880b2972d7282fbe7266a7ba",
+    "04_render/shot_01/5656_0069.png": "50fa02d8071122f9b741a655c34d050b7df1b6bda32e6577be8f279b432a1b18",
+    "04_render/shot_01/5656_0070.png": "891a39261997850f8b0874bd31f1dbf747b14a9e20818443d23b18842674d230",
+    "04_render/shot_01/5656_0071.png": "b5e045422d4525acd93f6517f957b49a5b428a92b6ad5c3d2865271c14f0f57c",
+    "04_render/shot_01/5656_0072.png": "46392e844c50d1fc9b27dcbaf677efdf112d9023372a21f07ba4d6b97ffc5e6f",
+    "04_render/shot_01/5656_0073.png": "c9bac459b7ddcd010c143aec4bbec2bb5984e4b0fc67eee6a7d9b4c0e6bd4efa",
+    "04_render/shot_01/5656_0074.png": "00e3b17b15ae36c064d5794a2cc0f432afde7037b6640610aad17c1f34ccc965",
+    "04_render/shot_01/5656_0075.png": "4be7c0ff5fae4afe57612e8c7cc1ae77466bbc676e12318943c7815da881c221",
+    "04_render/shot_01/5656_0076.png": "12a5e3346696d766e53ee9b37c99293450858e9da7b8d97b405adbf359ea0109",
+    "04_render/shot_01/5656_0077.png": "a8a0fd466a62d06ba583f6bef0dae33122b7f02ddca60ae018b1e62c13b85edc",
+    "04_render/shot_01/5656_0078.png": "38df7794efedac62166dddd7dbd34f1032c7c04ef306d6f3dfba35d180b1ae8a",
+    "04_render/shot_01/5656_0079.png": "7824e3f467c6b4386537da70bb5a7915a1bbbe37bca0379d758176fdf0074291",
+    "04_render/shot_01/5656_0080.png": "fab1fee26e53e537dca8a8eb03b144c46daa91ca82373d9e7d4ca354affff4eb",
+    "04_render/shot_01/5656_0081.png": "1a06a7cb42b2c9c8c510fac5b2b19b19cb6dd720e409d8a925456bdcaa4fddea",
+    "04_render/shot_01/5656_0082.png": "004bbe3df4728a8bc780a21ea3f8a939ec6ff76edc366f3f30b88a3164b36b14",
+    "04_render/shot_01/5656_0083.png": "91f4c86958cc72cf42ff7032b4595226688a8382d886d328774d7a322d006452",
+    "04_render/shot_01/5656_0084.png": "5c7f43b75b93598ad1dd21abbd3bcbfa2f5f229b76f280a8a4e8c83cb4335de5",
+    "04_render/shot_01/5656_0085.png": "1f21ea8a1f2a62306f25969473a9be706efbcdc872d7ceba42d79a0c05e27c2b",
+    "04_render/shot_01/5656_0086.png": "adc29509267322af276245678f890aff8b3bcf2cd46fe6fc51df7dea513289b6",
+    "04_render/shot_01/5656_0087.png": "bae391e4d3b1cda577aab57eff1872bd98a76fac5ab7720588701c163affc90b",
+    "04_render/shot_01/5656_0088.png": "18aaf0bdf3911bd6f62b2f6d994ea8f87f94c719e4a7eaf7ffd7b37e93ee6275",
+    "04_render/shot_01/5656_0089.png": "5f611a9fe5a15f339229d7ad6e58dd6aea58fb34afeee5e576ff8f5f87b5f3a5",
+    "04_render/shot_01/5656_0090.png": "53bdbfb0b8c31b9fb39eea2cb442b925ba748046290bfb99368970414b15b007",
+    "04_render/shot_01/5656_0091.png": "b616f53ff5604498167581d1fbfff2cb707378c71b838d269b30c17c88312291",
+    "04_render/shot_01/5656_0092.png": "d67e7026f90855faebde3a10c2f77a5b55754f33252b399c38aeb9cb0b97e80e",
+    "04_render/shot_01/5656_0093.png": "9ba264e1c74905c1a87b7ae31b79bcbbfaf60baf2c88569374636d240cc10c4f",
+    "04_render/shot_01/5656_0094.png": "c70c80cdb6945227fcd8c5008cc97087676640c56f90c578c3e79be73eafcbca",
+    "04_render/shot_01/5656_0095.png": "46736be3e0518cf711b96b401c08e384a95a50bb3fd2016861fa7766a728d55e",
+    "04_render/shot_01/5656_0096.png": "f8c083d51ea4f948f78f87e9f386746910cce0dd1c4493fd72929e8584379f30",
+    "04_render/shot_01/5656_0097.png": "42ee6874732cdeafed7bd588d8ee5768a8695e342feb9a1601c580a65f9b24a8",
+    "04_render/shot_01/5656_0098.png": "f525c18b78a992ad54942c205f0f07086dd88527c81e3baf40b537880cc4a4b3",
+    "04_render/shot_01/5656_0099.png": "e943019c49d38d9ede6c4890dd79463a71cf8cea212580b54a0e748274f1caf6",
+    "04_render/shot_01/5656_0100.png": "b0bb698adbdc9c51a8b6dd5c590864cf5d37255682931ed6c523fa44f8199ce3",
+    "04_render/shot_01/5656_0101.png": "307148f72cae11070041d084997384a73fdad5f578e504c0ce2395f2767c38de",
+    "04_render/shot_01/5656_0102.png": "1fe4bb2d685e8b9cd0f3e771e71eccad5e1cb7a109229e41f50208ae83d8a81f",
+    "04_render/shot_01/5656_0103.png": "b0820844252da6ab8e45e7548a5c225367c961a408721a6a2ce79e178441412d",
+    "04_render/shot_01/5656_0104.png": "97b18199161b173766ff26e385ab98abed65e6138658af23f7ade69af629d6db",
+    "04_render/shot_01/5656_0105.png": "488099bb4bff1812be494ec2ff53569ddcb5a422137a903b988207e290b7f3fd",
+    "04_render/shot_01/5656_0106.png": "e20368dffd5fe5a355d63d6c7e79dd5b8290f3eb00fefd68eb3e7abbc3953c65",
+    "04_render/shot_01/5656_0107.png": "c0fc8cb611559439ebea12c6aca06cbf9f3bfbb895d71de7995f0bc9fb151bc9",
+    "04_render/shot_01/5656_0108.png": "5d599c6378aff19b32f1604beefede98b09fc2b1e32905b6ad17918bac7f77f6",
+    "04_render/shot_01/5656_0109.png": "738dea0fc66028c2d6ec31cd4fb742a1343963a03916d9b48991973729a1837c",
+    "04_render/shot_01/5656_0110.png": "4b5e102f00b54e17732a3e9d7dee3cbda4c35695a5ebe0c04bd9afe1f9e9bf73",
+    "04_render/shot_01/5656_0111.png": "9e94ea47a0e194ca0d373e86c793e2a88a7ef47a8e48ccf16ba5f474fecb570d",
+    "04_render/shot_01/5656_0112.png": "1c3d93bb6177c52d43f8ce0d720f5349a085843d6987ef5bf7ce2df322e7ccaf",
+    "04_render/shot_01/5656_0113.png": "f653f571721bf3cf111b3b5b1112d6076c3bb195e673c970b025633d8bed4736",
+    "04_render/shot_01/5656_0114.png": "4479375e7c4845ca7dce450fa52c02f4105fed330339461c041919adb842eec9",
+    "04_render/shot_01/5656_0115.png": "fb55e7ce64c708d34d945d5ea14dff317b02d1368d87c3a1796d6dd9d75b5137",
+    "04_render/shot_01/5656_0116.png": "b06ae3757e081e99dc97b44730b47a798a5144385a134a674617490b27d97348",
+    "04_render/shot_01/5656_0117.png": "894bd5a3fbda1e0e9a123513ef1ab33c13e847f2a0a5bd3f89dde89990e8cb13",
+    "04_render/shot_01/5656_0118.png": "f7fd2143b2f91a851ed7109058cda3a3b9cf9aa6d7942a78702355e9a8cf825a",
+    "04_render/shot_01/5656_0119.png": "79eb016e5dec4b9aa09b8355faba4e796fbefb14e9c99f5902976e84d0b54aab",
+    "04_render/shot_01/5656_0120.png": "834dfb96b1f893ce5642fd390b12b94492b00fbef212a1c90a4bbb42bb843bbf",
+    "04_render/shot_01/5656_0121.png": "9a155c21ec0c387835370da8044c0f2aa0a0e6383309bbf1fcd01ea0268c79d5",
+    "04_render/shot_01/5656_0122.png": "b0962165c6831e17664505fdde7bd3e6cfbd509efb92963aa7e3dd60a49d9ed2",
+    "04_render/shot_01/5656_0123.png": "a2b3e5666d3cba79610e9a1c381810d8649b7b34755920c8252f01f2447be308",
+    "04_render/shot_01/5656_0124.png": "f257bff3b592c27d24230b681538ea33498126525b8be54e88c992fc79519e2e",
+    "04_render/shot_01/5656_0125.png": "1a205aa318ac5f63097f05557c8296c1fb96a2b726c7b246bb17ed35fb039038",
+    "04_render/shot_01/5656_0126.png": "e658ef39921a3dc5697551d70ba88aed77b0c3e8cb82381bf39075da403ebcdf",
+    "04_render/shot_01/5656_0127.png": "3b8f8326b2829255f4909f9bede9544ac9eba2c6a5ac1dbd82f9c63fac39547f",
+    "04_render/shot_01/5656_0128.png": "b30d01a9d1ea1125083e21be4179573e8573862b4f59271346b834161bdfb03d",
+    "04_render/shot_01/5656_0129.png": "0bb86419cc14fd163593dcc58126278162e43c0d22064e56fc67a05e6f279b6b",
+    "04_render/shot_01/5656_0130.png": "8df01fee5c005af1a22769117af6a4cc708e7c9aa217eb7dd1249374d44e1674",
+    "04_render/shot_01/5656_0131.png": "8320e58655c78e4fb2427bdf0e6c9f931cae8f1c7071440b70a872927022ae65",
+    "04_render/shot_01/5656_0132.png": "eb354a0615da897497d00779f5152496055a99a872cab1af55c4ec4b5b997609",
+    "04_render/shot_01/5656_0133.png": "85b247914c6fa962e26a657d6edbb0b13fda8075f90e55671670e98fb258718c",
+    "04_render/shot_01/5656_0134.png": "72de2e1dcfe4c808c5aa47642072fdf18514d9b859af5817f844dc6809104850",
+    "04_render/shot_01/5656_0135.png": "fdd691470fd1c00e68761eb4d74047257016cb3c70604cbf939c61e77e10ae76",
+    "04_render/shot_01/5656_0136.png": "9c09e75f8054aee69ee758ec8d271f4e7e1dd6843073f001edc89ec954d6e56b",
+    "04_render/shot_01/5656_0137.png": "8e8323265447e5a0c3415f4e4918d7d18461a85f989dc389c824d0ec429517ad",
+    "04_render/shot_01/5656_0138.png": "16bdef2554b8c3386e884b9e617ef3fa8c7ca1b23ce72ca17c6a1dc3fb9e8079",
+    "04_render/shot_01/5656_0139.png": "585a87d98201346a932337a6f2e842fa781cafd3d60806146d1656b17ccc8ecd",
+    "04_render/shot_01/5656_0140.png": "dcd568dad04c2a736627cb6069086848c74c9e7763dc4054c55032d2269e96f2",
+    "04_render/shot_01/5656_0141.png": "7f007915428ab751871d14bfe165bbb27f28659bc129f3574ad3590dafa18228",
+    "04_render/shot_01/5656_0142.png": "69de0de1820ae63887427dcadffcdb2347b514d6b77ef9f217a47fd3a7fe446b",
+    "04_render/shot_01/5656_0143.png": "4286d3898fbae25bb09dc83ed5d904e6cb8c2fdec1a661ee87511aa3e764a1d6",
+    "04_render/shot_01/5656_0144.png": "33050177a6d4d5e2a06b9227d80b0e1860ba2a736d7aa0d0e4302c676b891141",
+    "04_render/shot_01/5656_0145.png": "40bab1efec46dbc132c5572827bc1638a7bdf06c144cb5ee6c5a670e07edb199",
+    "04_render/shot_01/5656_0146.png": "1d158382e645dcfd00470d2fd876cccbbd5d88271fe6ff3c1f08d20e2c40cedd",
+    "04_render/shot_01/5656_0147.png": "f7f83c63fe814cf736ed8b39a65ad36fc6f64bcbc23d350358c110d9db2b7533",
+    "04_render/shot_01/5656_0148.png": "c1672bed0c7b8ce3d618aa337fba0d61c540d20996f9eae4789233082ed6b1ec",
+    "04_render/shot_01/5656_0149.png": "f990497fb1d16816e2cbae635c57de0da31cfcb62486d810c6683b51acbe754e",
+    "04_render/shot_01/5656_0150.png": "e88c612f73bec96f8b87cf185153d1dda02afc1fa044a19165c0202fd9d0b44e",
+    "04_render/shot_01/5656_0151.png": "de3f4a7a43179e08041e12a65ead3729a8db5cc32b475f09f693fd99044678a7",
+    "04_render/shot_01/5656_0152.png": "81b786141884276cd4afc4694911c730ae2c5e5ec13849c7383a24847f3e3772",
+    "04_render/shot_01/5656_0153.png": "eb3cfb5383eedbd3540162462094cad5c4574e3590e3018bdf5dc7042a6d6fff",
+    "04_render/shot_01/5656_0154.png": "b91f7d60d53f57557995c992abaa72f164d0a300882990e0c5e698cdf388353e",
+    "04_render/shot_01/5656_0155.png": "00a63c7c8e801a526ec52fa48a1a23b18bbb818727614167c12fccad64da9bd5",
+    "04_render/shot_01/5656_0156.png": "3ed97034aefc545d79ec7a7d7833585209fe01fb1e4bdbff4c96a877bf1516aa",
+    "04_render/shot_01/5656_0157.png": "03a441906b3a7e41110c5b47ef29f902b780e347779a188910958fc5f455cb2f",
+    "04_render/shot_01/5656_0158.png": "87bc4b4a5c5ee64209c1a3a05752a55db2c505d313704e5c4af6b247104b5063",
+    "04_render/shot_01/5656_0159.png": "e64dd466519c8b611a641488b62e4e0188e7a2f843d322d3469e7c0001554e91",
+    "04_render/shot_01/5656_0160.png": "5a5b4505467dfe7c122db87cf7014084666275a80a7e81e6680561b73cb65440",
+    "04_render/shot_01/5656_0161.png": "ff129f46cfca3a56495fa3e33f0e09a84279cac6bcf8d31682dd77b922afc3cc",
+    "04_render/shot_01/5656_0162.png": "1375bf3a97623d4ce7262d7f039c45498c85fb6b0d3251f112349df366221fb0",
+    "04_render/shot_01/5656_0163.png": "31dee90253e554b2cd671adee3ab0c6d907ecc6264ed59ea9ab6dbffdfa3826c",
+    "04_render/shot_01/5656_0164.png": "20b1512a7dce8b7c72bd9a3a55440911c1beb712724719cb76be253614cbaadb",
+    "04_render/shot_01/5656_0165.png": "4be57545212a5ce5062bf6a34944f94ff057972970057264b5d4b55610932c83",
+    "04_render/shot_01/5656_0166.png": "75255a833d7ecf6024f334bd3b25667b219f38e410c29668f3d851a5eb1b6550",
+    "04_render/shot_01/5656_0167.png": "351b248007438679627f8373702157a7c2f08738f527cda71f98b7417f50a8d9",
+    "04_render/shot_01/5656_0168.png": "af6d38bf18e0d04a721c745abef5acd9375afe4174cdf8245e206c845b60cdec",
+    "04_render/shot_01/5656_0169.png": "407f4e251ac581386db4c80a6067b4a0b298d0f5ed99df49dae5c427aa876441",
+    "04_render/shot_01/5656_0170.png": "27181e94f28d7bef07b20c421a0f6da2f57a63e1db27da94bc337acf2d7a9426",
+    "04_render/shot_01/5656_0171.png": "80520e6969839060ddece5c98d4beb5f52338f5e9b6f3de706c930e8d80adc8c",
+    "04_render/shot_01/5656_0172.png": "d1bae2131ca87cca463d51dfd98958c792d43311c1a440187385eda8687dcaea",
+    "04_render/shot_01/5656_0173.png": "da08e3efc0a52aca5b31e7a51b8c8e5ec092c860704d1f41dd4c41da13108fb7",
+    "04_render/shot_01/5656_0174.png": "eff947bb77a7201bc3201dd82c1216a1b620e4d0fdaa44c22d26dd66e3ca7d6d",
+    "04_render/shot_01/5656_0175.png": "0169540c26c51b68d283211e4632e7876ca0e49056835a1d26f145396acd831b",
+    "04_render/shot_01/5656_0176.png": "261f391f885e26873831c59bb04327f91b964cc4bca6d6f6a3ec262283b65cdc",
+    "04_render/shot_01/5656_0177.png": "9bffee19c34bf7145ce11e8a35a808c45612f867c257a0ac1159c6d3fade3a26",
+    "04_render/shot_01/5656_0178.png": "ffadd8162a35bef6a1f73b6b0ea3b90a5759e5725772aae1a31b6c2588b5c408",
+    "04_render/shot_01/5656_0179.png": "5145ce6a96dd35f67594723cf4baaaf4a23e1802880a77c2485efea3bca91028",
+    "04_render/shot_01/5656_0180.png": "ec03f860dde14d7a451887601fa9fe865ae69fcb3c94cdfecd13192464faa6db",
+    "04_render/shot_01/5656_0181.png": "aea3190db576ad58380f100d507f0ef4e59c0ac070af2413c81f5adf77c04baf",
+    "04_render/shot_01/5656_0182.png": "ed1ecde2719245ec0cec6fa30b7255bdb8f10263c2323e73a7ad37baa36caeaa",
+    "04_render/shot_01/5656_0183.png": "e92b0e1e77ea1970b0457d3431342554fe336d162c56c2ee2cbbab885febb540",
+    "04_render/shot_01/5656_0184.png": "3c638a441e31b66481fca44e544dff7287fe0b70f7aa522694c46b6532427beb",
+    "04_render/shot_01/5656_0185.png": "7af6781e592af52886c8a5b8c9657acf5bcffae0cd1a666b536ac1d3f333a644",
+    "04_render/shot_01/5656_0186.png": "bb73414e7c47bc19a59b28943f684ee66bd434c80df7ad1bc9a5dfcd4b6655c4",
+    "04_render/shot_01/5656_0187.png": "6b55ac5b69dfbddc5509cd1750d984616ceea903c2bc3e086ce9f623ba24c1f7",
+    "04_render/shot_01/5656_0188.png": "3c3a5455cb0cfaa62d574e58f3cdaf98638a7c3e3260fea8ac049eaa73bac3ed",
+    "04_render/shot_01/5656_0189.png": "8daa9f04ed9a3214d25d777f26f3d9b1e5b49abc30a3786e8ea881800167c41b",
+    "04_render/shot_01/5656_0190.png": "2674bccd91ccc709c9de48dfff9448e150bb21f9c2301ab8abbad26fc02e6882",
+    "04_render/shot_01/5656_0191.png": "6ce49c0553de9fc8a3d9ea2442089b9789260a6f00acd62ea44504789dd502ca",
+    "04_render/shot_01/5656_0192.png": "baccdab7606b194b08126a819f66ded7b7b2eab157e2b2d50d572811428f631f",
+    "04_render/shot_01/5656_0193.png": "ad60cce32650acabae89b48526fc3e2ad40e596158338e287a4dc4312df54be7",
+    "04_render/shot_01/5656_0194.png": "7981db40babe55f5a38072876e2858c3629488030e8063c6e6be6d2613fe4bf1",
+    "04_render/shot_01/5656_0195.png": "b13b7f25595910d40483f80429d65a798fed0edac2947b2d0664a054bfc7170a",
+    "04_render/shot_01/5656_0196.png": "d198008b6483e1b58848942c2c3bb73591c960dad7e55e8ad83f7bb40f783f2e",
+    "04_render/shot_01/5656_0197.png": "a49b27adad5ddcdb499b7888c6f4a15782e9951e652ce62a3d5baf7b16655820",
+    "04_render/shot_01/5656_0198.png": "3f4a249ab721bf0b8fe2da8d164e99ddc4a217e2b2cfbf15a56c86e0552d3aca",
+    "04_render/shot_01/5656_0199.png": "c241152f51833a9ab46ff609c1b39943aa101fe63e2f51da8c12a8432117e5b5",
+    "04_render/shot_01/5656_0200.png": "79ac6ea9ecb535850729b9c4e4ed2d8b89bf4dacdff989126b60c3baa7f20e6f",
+    "04_render/shot_01/5656_0201.png": "c21048a33e609f56f9d7fab7ceff04634d7c7fd75a4b9f8a8219d15dfac6807a",
+    "04_render/shot_01/5656_0202.png": "536db198ca3154f37aba5d998fb534f3cd64d3eaafc789bbebdbad225937eb0c",
+    "04_render/shot_01/5656_0203.png": "363127c9ad5870d5a38807d3629ba08883faf52aa7dd0d87bebd9dd81a2e1003",
+    "04_render/shot_01/5656_0204.png": "8765055689680c1b06265c0879fef8e69367c7c753517e1a8827dfde777bb079",
+    "04_render/shot_01/5656_0205.png": "7a08a64210735308c923db36765fc92c10602ad59e608fc9233c5d205faf0302",
+    "04_render/shot_01/5656_0206.png": "10ddb918fa95eda7dbe84ecdd9a9d1a15587d0c645e445bcc361ef1f87b8d005",
+    "04_render/shot_01/5656_0207.png": "dc315c9d4bc4d50705463f748d264ba9627302474923b24df89ef95b33645731",
+    "04_render/shot_01/5656_0208.png": "d022c6dafd658b8aa55d860061211c04659e5736f5bfdf5b7399435da5950045",
+    "04_render/shot_01/5656_0209.png": "a71f64079368ec25214a73c7eda1222a5b0bb97099429dbed5d92c2bf982f776",
+    "04_render/shot_01/5656_0210.png": "f97f43b2ea8cedb3cf6090d8512b1ac0c2b3c48778179aec78f039acf765c426",
+    "04_render/shot_01/5656_0211.png": "848faa64656d56688d2e79ea3d8103c4066adc3e455efb91d136bbed13092e93",
+    "04_render/shot_01/5656_0212.png": "ff9ed6d79380e975ef8d3a63ce336afed69fb4d02977e645860fb03054fb3e18",
+    "04_render/shot_01/5656_0213.png": "23b4d42f04b571f3d1aa877beadabddde7c1f92eaf06ab871b8318257e976ac1",
+    "04_render/shot_01/5656_0214.png": "e6939c9da8b290776ebfe41b5c03c21ae7239fb6084d337a6ee4536a4543c5d2",
+    "04_render/shot_01/5656_0215.png": "4f351b3cfb072336b356298e6cc8be41c7a36d775a9df8b5f0082731cd858f47",
+    "04_render/shot_01/5656_0216.png": "47421d44b12e5efd203579141ef09c9d1bab0bb0603053f26cc4d8643813297a",
+    "04_render/shot_01/5656_0217.png": "6a6624f4dbb206433b4aad6c3f9dc1f03fec02b53c07808f6dde173743031c08",
+    "04_render/shot_01/5656_0218.png": "e3291d550801eacf8db249bf13ee948376a97ebc04faf59fd52b5221a7289a37",
+    "04_render/shot_01/5656_0219.png": "1639d0aedaca2ef297517297865e558b890ae7ac4b6aefcf41380bcc17be56e5",
+    "04_render/shot_01/5656_0220.png": "30e9c70f9afb56a6f4fc9cd9457d2b733e1aa091a5076834e3a2533f0fe2d915",
+    "04_render/shot_01/5656_0221.png": "4d282a12a4f6458c5b3afd266684d0b618b4ca5fb3992f7f00cadd075718c6e5",
+    "04_render/shot_01/5656_0222.png": "c59e74238752a1f9d95778aa443fc9feac1f6f4d22a53256d4ff73a3bb2437fc",
+    "04_render/shot_01/5656_0223.png": "0066ef16aec59509f7c2917ca4ce5d6de13c23925696025e4a3db082d7e86a39",
+    "04_render/shot_01/5656_0224.png": "fe7f17432184b076204b169b5cb6e2416d912b43cccc03d852882c35361bde80",
+    "04_render/shot_01/5656_0225.png": "85d136930621039ff9924b1d697d121d1f4b04328f235970d1944d796f31d461",
+    "04_render/shot_01/5656_0226.png": "eaf0af90462773681107ec708e19ff6c684d531743d39b831ea15ba388b5882c",
+    "04_render/shot_01/5656_0227.png": "b14a980cc1483402955c4f0fc0228542b2c88ac7b3963b70e4138541f2462bea",
+    "04_render/shot_01/5656_0228.png": "02f100f4439c24939908b4aae2daff35d261dc81bf4fe1c466f91afdb49740d2",
+    "04_render/shot_01/5656_0229.png": "79042961c74819024cf6fe208636b6c6128d55507d7058167fb6f4f584b6b653",
+    "04_render/shot_01/5656_0230.png": "ce104080f4ab8962d76ef7a5aba5d29740f2dbe515e7924c306532684f465b02",
+    "04_render/shot_01/5656_0231.png": "f18d7bb34b6ccbd7b56bd81c87d91608267afac8969337bf5379e2aa0f291936",
+    "04_render/shot_01/5656_0232.png": "d25646472a035bf4badc00e1e91648ac1dd5dbceba01c3513ed848dc91d488f7",
+    "04_render/shot_01/5656_0233.png": "7e979a04372f654ec7ce4d5b3c4ce98a626cf007f436701d22003384161c4504",
+    "04_render/shot_01/5656_0234.png": "54bda6f684334dfa81a5f08a2a99f0f08b806ef1a3add4326b1ada8980b3933e",
+    "04_render/shot_01/5656_0235.png": "715a2605c92246a7590167d6452e866029718a4c406b728757d971bc2eb60e81",
+    "04_render/shot_01/5656_0236.png": "58e6d16a4215c371094e2924ca41c8c4e19c0cd9261fb1b2a456447e5283c3ac",
+    "04_render/shot_01/5656_0237.png": "1aaf717075373d6cfc7d80c6a1cdf7337b439aa4cf196153ed9eb55cf54b2da6",
+    "04_render/shot_01/5656_0238.png": "fe3c1e475539148220a3798c2e9b9257878972cc44e6839e00be6b3498fe79f7",
+    "04_render/shot_01/5656_0239.png": "66daa333dc460aaa3bc87747e5ce003b00558ebb1ead7b31e37bd3ac1c8793c6",
+    "04_render/shot_01/5656_0240.png": "3878c414469f09280b108b5acd65229081d54a283a7069a433078278ddc7dbd7",
+    "04_render/shot_01/5656_0241.png": "f4acfdeed3a12d67ef0ded8e815b0a7cd1fc7a07980c49e1f5310f0f8f7cbeac",
+    "04_render/shot_01/5656_0242.png": "b03f0581ea391498c2cd4eb9b507dbfe0f3bb3c6311ace64380918df553f504e",
+    "04_render/shot_01/5656_0243.png": "c5d2bb1ec800f344ec3dd02dcb56b79d65a959e770e5c3ac238d38271e542d66",
+    "04_render/shot_01/5656_0244.png": "fab3f24bf99e19486e14f17391b41933279060c315fa2e477a1037a12a6d29c1",
+    "04_render/shot_01/5656_0245.png": "31c7e2dc3a292cab46b5948af65008c7cb6baf34398c8554d4040a99f105bb3b",
+    "04_render/shot_01/5656_0246.png": "83278aa602aa77714f591a3a404e25856cc4d70ff9f800d0fd6bba9e4914a886",
+    "04_render/shot_01/5656_0247.png": "55e2aaeb2c09b49f9948fc652d6ff3e2823e8b83c59bc709867f4fca9256afbc",
+    "04_render/shot_01/5656_0248.png": "f96395614575448f5719c87bc321624de54526f105d2ed95d2b0368f3970a2d5",
+    "04_render/shot_01/5656_0249.png": "bcbdcf6d04c19cc755cd9fa4dbad2a440839d7d83367133b0cc98409f69060db",
+    "04_render/shot_01/5656_0250.png": "5dc93b5bcbeeb202724d8b9be13e6159cd15482ce57c1c3e5c38f88785b76eb5",
+    "04_render/shot_01/5656_0251.png": "652baed2eda9f04133298ed482664192cb5387e7cbe1a7ea5f6903ea0c521ac5",
+    "04_render/shot_01/5656_0252.png": "54d09ad5597629941e96ee244f08293d3ca3713015378a1e5cc05768cda568d0",
+    "04_render/shot_01/5656_0253.png": "01868e0561bb7122ee6a46266c8633956bf8c64222fa6ea662baea3f4f83f65e",
+    "04_render/shot_01/5656_0254.png": "6876dd5d0f68f7bdc6cdc75ec195b0cf6b6e815de6b6f86d93319123b6eb0c46",
+    "04_render/shot_01/5656_0255.png": "77a0bcf62b98746ca26fb1ff714b90a3a93dd5de9a65391c0c1e2355ab4c7aad",
+    "04_render/shot_01/5656_0256.png": "23fed72d367205c0b22ba00cf8ad65e26a5d78725b743b250a238cb36b5cc696",
+    "04_render/shot_01/5656_0257.png": "1c680dce15a735744c370c0f399bc89d0fdff2ee7975959959a306416d3472cf",
+    "04_render/shot_01/5656_0258.png": "3d00e23c414e0f6d23bad5339b3d5d96238895cb0045f860f1101bd1a36bcd57",
+    "04_render/shot_01/5656_0259.png": "97a4f6fc7287ae0886aa79ed89faea38cb077a2f042bf39be837c4cbfdd155f0",
+    "04_render/shot_01/5656_0260.png": "0500550f2ee413496902b766217c394f5d436a4d3257ab099051f4a5bbb7b58f",
+    "04_render/shot_01/5656_0261.png": "bbf6f68a4e886dbd132f3277ea77652e538cc66f1b90d87d959597bc85d8f454",
+    "04_render/shot_01/5656_0262.png": "43b060cebca9838dfcf08d50dbbb83a41da7a3e1a6dc29372fb29ba147adcc34",
+    "04_render/shot_01/5656_0263.png": "012952636af8165dc0ff555d942d7a5c2a1f0fb6fe25f63d8689d46aea92413b",
+    "04_render/shot_01/5656_0264.png": "9545577cbc6ece1d002901a0d675db50e8e9d7a539ddcb4cc1f6802338afda52",
+    "04_render/shot_01/5656_0265.png": "97f6857f6733779777554db39c1af217edb27cbbe266a27471c60394dc84fc35",
+    "04_render/shot_01/5656_0266.png": "93fb178229c169392fbe2b4f321912fada5a2f92c68b2829d5f8abcbe33035bf",
+    "04_render/shot_01/5656_0267.png": "9398ed62c4d8659e2ba29c66687616a244f9cb35784aa9eb9faed0fb7a67022a",
+    "04_render/shot_01/5656_0268.png": "593b9a4130ffc07ec521c9a68a1ebe252032aa58ddd042267c5e14be555db7ad",
+    "04_render/shot_01/5656_0269.png": "8d0bb0c572ad3bca3fe681986279707f134e1c26a81c534b7f50e79596a92341",
+    "04_render/shot_01/5656_0270.png": "48fb5d8e4f0a4f3d039d1b5353943e36c855ad14a03dbf68738c612223fd280b",
+    "04_render/shot_01/5656_0271.png": "7588407e62d481b2dfb2048f9c154fcec8374422be15db8b88504b5f2b73c4dc",
+    "04_render/shot_01/5656_0272.png": "a2b472da33f6b3233a1c63d5ae71a3a03098b65788fac4c48768735f5bbc0385",
+    "04_render/shot_01/5656_0273.png": "fb42853e7555a04e2eb1ff88770df9689909f4c073c5c8325d47ec2a080a7ddb",
+    "04_render/shot_01/5656_0274.png": "fe1b2160ba649f981fa2faf34fc495aec979fad51b0457069940cfd5b32ab769",
+    "04_render/shot_01/5656_0275.png": "9fc759767ee6a73c1fa2b6a53c7ec7efe2a869f5077f2a1cc9f594d3b7dfe3c4",
+    "04_render/shot_01/5656_0276.png": "a07803f0ef4a02c68ef2207bc92e0a2ddd15418607e629e054030afdace11a7c",
+    "04_render/shot_01/5656_0277.png": "eb159c79c7e6ce7bce6646d155a4a7330e69e34c3b4d2106a541ff19905796e7",
+    "04_render/shot_01/5656_0278.png": "12c7967940bebbc3464442e142a8ec6a33ee9e05cbb10c7b7f61e3d32d917aa3",
+    "04_render/shot_01/5656_0279.png": "5a6b064ab169825fc841c8a34e9442d1226f307899e6af59eb3fad9e9d925f84",
+    "04_render/shot_01/5656_0280.png": "76f09765d4cf3613e65fb528e1fa5ffe3a83474c1d2be3a1fd218d1da52b508d",
+    "04_render/shot_01/5656_0281.png": "8f2aaffaae0c1f6bbe1e62829c5323de8cedd780004d87092b92708a9d57c286",
+    "04_render/shot_01/5656_0282.png": "cfe6a3938d9165a4ea40619725b28d401a04145268713f1016bc0cadb9923bee",
+    "04_render/shot_01/5656_0283.png": "e29e20019fde8ee8a92cf6257b5d1a2b9394c9c3f1160e242342fc1b72b8bb6c",
+    "04_render/shot_01/5656_0284.png": "f43d4f20b4a79ce38c4266911a43f3a1df3f42b974df344c7ae0c2905ac4dc69",
+    "04_render/shot_01/5656_0285.png": "bf6bac40a3315ef23c4d14eab007104cf87037634d9e5f0c98fb53be27588c08",
+    "04_render/shot_01/5656_0286.png": "6a074a7b9b95d1417c64d87d33cce18be03f88d364f22706e21808389165a11f",
+    "04_render/shot_01/5656_0287.png": "0d110a0f11d589cb6124aabaf86f5a99e2e6dee7bf547073dbcf158265aa2e74",
+    "04_render/shot_01/5656_0288.png": "62e051e9319d6fa390a907002691ae5dc173e9bd1fef3474c2446939434e398b",
+    "04_render/shot_01_render_ledger.jsonl": "223f737c3f7ef01cf2999e40db97a6cae232ab2a74a7daef727de359197e8681",
+    "07_output/5656_final_1080p24_h264.mp4": "5fdde1272e8f406772e92a85bc15deb2794a2295e47e2a91f85ee2b57c770271",
+    "08_preview/5656_contact_sheet_arc.jpg": "8c91ad8edd1090c4acb75fe77fe3ee3f92bbcc9af99e7e68cf1fe3b44f1f0c85",
+    "08_preview/5656_contact_sheet_first_mid_last.jpg": "d2bcfa82aad0d61b7247f1d9af8e7b84b30c9e5d48ffb03cd8dc9f2b375d7715",
+    "08_preview/5656_preview_lowbitrate_960x540.mp4": "2ea37faea65218812cc27dcc77e633aa3ed86a82aa28de8865315c34f9c3266d",
+    "08_preview/5656_recheck_frame0145_1080p.png": "f69dee0644e20fca290f24502454678d385397018ea576f4780268787f5a0a33",
+    "08_preview/5656_sameframe_compare.jpg": "f6c3583dcfd4863334c3d6f22ba502f59a14fb218ac7c405795de2d12a5de807",
+    "08_preview/5656_sameframe_recheck.json": "8f301c1ec819b8379c0e39a0d8ae6959bcb20e00137d72fd797dbe7844f51af7",
+    "BOM.csv": "b76f846d631202e052bb76f46aaffe21c4a00fd46fa538703169118a4ce4128f",
+    "README_DELIVERY.md": "13fbc76f052b3b44a067025d938e81aca960a6d026ed12ae183e58a9f58374b6",
+    "REVISION_NOTES_V2.md": "41a8e48df344aedc2a1096e7732b55fec19ff00ade447db3f496b9b96dd89d3f",
+    "RIGHTS_AND_LICENSES.md": "38ca0bcc08e957650df7a95edcb5804fe1eba9095a2ce380698f47e579c0c403",
+    "object_inventory.csv": "dce57d19b189a335be06f4b615b480244f38861049d4d162bf902ca7adbfa780",
+    "shotlist.csv": "6305ed68bc1cc1c304094131b23ecf625b909b20ca359b31a2a5b704592debe3"
+  },
+  "known_limits": [
+    "技术刚体段只驱动可见根节点的微动/落稳（252–288），其余逐层运动是作者关键帧；非全机结构求解。",
+    "模型为原创概念设计，不含客户CAD或品牌真实复刻；LCD数值为自制几何。",
+    "v2观感返修已通过背光降至0.42W与玻璃反射参数优化消除首尾白色遮光带；可读性属画面质量，以正式成片目视验收为准，不宣称数学意义上的全像素无高光。",
+    "烘焙缓存保存为.blend内嵌point cache而非独立磁盘缓存文件；重开实测is_baked=true。",
+    "正式输出RGB16 PNG；H.264成片为常见8-bit yuv420p分发格式，保留16-bit母帧供再制作。",
+    "成片无音轨；无05_edit外部工程；无第三方素材或付费插件。",
+    "v2相机在6–9秒悬停段弧移并逐帧下降50mm，之后继续向收镜位下降；系相机关键帧轨迹，不是物理模拟。",
+    "v2电极片统一为低金属缎面香槟材质，四片同材质、各向异性为0；透过烟色玻璃的首尾英雄镜头仍允许随观察角与柔光反射出现自然明暗，不等于逐像素同色。",
+    "v2脚垫/紧固件保留在装配位随整机运动，不再有向下爆炸动画；内部五层的逐层展开与回落不变。",
+    "刚体回弹270–277帧施加了非负接触保护抬升，最大0.2202mm，以免衰减倾角使脚垫顶点瞬时低于地面；278帧起为零且锁存接地。见bake_audit及final_blend_audit。",
+    "同帧独立复渲可能因GPU非逐位确定性出现极微小差异，详见same_frame_recheck哈希/PSNR。"
+  ],
+  "file_count_including_manifest": 331,
+  "total_delivered_bytes_including_manifest": 1859680552
+}
