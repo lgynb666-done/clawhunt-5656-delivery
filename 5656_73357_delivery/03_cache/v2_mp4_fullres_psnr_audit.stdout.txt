@@ -1,0 +1,55 @@
+FULLRES_PSNR_AUDIT begin mp4_bytes=5015743
+norms_done elapsed=5.3s
+gemm_src_chunk 1-16 done elapsed=4.2s
+gemm_src_chunk 17-32 done elapsed=8.0s
+gemm_src_chunk 33-48 done elapsed=11.9s
+gemm_src_chunk 49-64 done elapsed=16.0s
+gemm_src_chunk 65-80 done elapsed=20.2s
+gemm_src_chunk 81-96 done elapsed=24.5s
+gemm_src_chunk 97-112 done elapsed=28.8s
+gemm_src_chunk 113-128 done elapsed=32.8s
+gemm_src_chunk 129-144 done elapsed=36.4s
+gemm_src_chunk 145-160 done elapsed=39.9s
+gemm_src_chunk 161-176 done elapsed=43.5s
+gemm_src_chunk 177-192 done elapsed=47.1s
+gemm_src_chunk 193-208 done elapsed=51.4s
+gemm_src_chunk 209-224 done elapsed=56.7s
+gemm_src_chunk 225-240 done elapsed=60.4s
+gemm_src_chunk 241-256 done elapsed=63.9s
+gemm_src_chunk 257-272 done elapsed=67.6s
+gemm_src_chunk 273-288 done elapsed=71.3s
+frame n0=0 same_psnr=43.5520 best=1 margin=0.5277 approx_rank=1 ok=True
+frame n0=24 same_psnr=43.2818 best=25 margin=0.8972 approx_rank=1 ok=True
+frame n0=48 same_psnr=43.1860 best=49 margin=15.3318 approx_rank=1 ok=True
+frame n0=72 same_psnr=42.9035 best=73 margin=21.4651 approx_rank=1 ok=True
+frame n0=96 same_psnr=42.5816 best=97 margin=15.7007 approx_rank=1 ok=True
+frame n0=120 same_psnr=42.8811 best=121 margin=13.9413 approx_rank=1 ok=True
+frame n0=144 same_psnr=43.0717 best=145 margin=5.1974 approx_rank=1 ok=True
+frame n0=168 same_psnr=42.9774 best=169 margin=8.3605 approx_rank=1 ok=True
+frame n0=192 same_psnr=42.8329 best=193 margin=5.5769 approx_rank=1 ok=True
+frame n0=216 same_psnr=42.8683 best=217 margin=1.7844 approx_rank=1 ok=True
+frame n0=240 same_psnr=42.5707 best=241 margin=16.5624 approx_rank=1 ok=True
+frame n0=264 same_psnr=42.4463 best=265 margin=25.5976 approx_rank=1 ok=True
+exact_extract n0=0 identical=True same_psnr=43.5520 neigh=[(2, 43.0243)] ok=True
+exact_extract n0=1 identical=True same_psnr=43.5534 neigh=[(1, 43.3626), (3, 42.4008)] ok=True
+exact_extract n0=2 identical=True same_psnr=43.5175 neigh=[(2, 42.3865), (4, 41.5178)] ok=True
+exact_extract n0=24 identical=True same_psnr=43.2818 neigh=[(24, 42.3847), (26, 35.8366)] ok=True
+exact_extract n0=48 identical=True same_psnr=43.1860 neigh=[(48, 20.6301), (50, 20.2073)] ok=True
+exact_extract n0=72 identical=True same_psnr=42.9035 neigh=[(72, 21.4009), (74, 21.4385)] ok=True
+exact_extract n0=96 identical=True same_psnr=42.5816 neigh=[(96, 26.1329), (98, 26.8809)] ok=True
+exact_extract n0=120 identical=True same_psnr=42.8811 neigh=[(120, 28.9398), (122, 28.8249)] ok=True
+exact_extract n0=144 identical=True same_psnr=43.0717 neigh=[(144, 37.513), (146, 37.8743)] ok=True
+exact_extract n0=168 identical=True same_psnr=42.9774 neigh=[(168, 34.2934), (170, 34.617)] ok=True
+exact_extract n0=192 identical=True same_psnr=42.8329 neigh=[(192, 36.9432), (194, 37.256)] ok=True
+exact_extract n0=203 identical=True same_psnr=42.8179 neigh=[(203, 37.4646), (205, 37.7733)] ok=True
+exact_extract n0=216 identical=True same_psnr=42.8683 neigh=[(216, 39.9019), (218, 41.084)] ok=True
+exact_extract n0=240 identical=True same_psnr=42.5707 neigh=[(240, 26.0083), (242, 24.8354)] ok=True
+exact_extract n0=264 identical=True same_psnr=42.4463 neigh=[(264, 16.7317), (266, 16.8487)] ok=True
+exact_extract n0=287 identical=True same_psnr=42.8715 neigh=[(287, 34.195)] ok=True
+V2_MP4_FULLRES_PSNR_AUDIT result file=D:\deepseek\bot\V4.1-Flash\20261219_5656履约_返修v2\09_logs\v2_mp4_fullres_psnr_audit.json sha256=678e0f57e076a59f6bd17ea3411ad478f54369ac7e10cc727afe0632196ef77b bytes=257944
+V2_MP4_FULLRES_PSNR_SUMMARY exact_same_index_matches=288/288 mismatches=0 same_psnr_db[min=42.3663 max=43.5534 mean=42.9575] margin_db[min=0.1907@n0=1 max=25.8072 mean=13.1171] exact_extract=16/16
+LEGACY_MISMATCH_RESOLVED n0=2 expected_frame=3 best_source_frame=3 best_psnr=43.5175 second_psnr=42.3865 margin=1.1310 same_index_mse=2.892891
+LEGACY_MISMATCH_RESOLVED n0=24 expected_frame=25 best_source_frame=25 best_psnr=43.2818 second_psnr=42.3847 margin=0.8972 same_index_mse=3.054192
+LEGACY_MISMATCH_RESOLVED n0=203 expected_frame=204 best_source_frame=204 best_psnr=42.8179 second_psnr=37.7733 margin=5.0447 same_index_mse=3.398518
+elapsed_total=121.0s
+V2_MP4_FULLRES_PSNR_ALIGNMENT_OK 288/288
