@@ -1,0 +1,9 @@
+﻿category,item,origin,license_or_terms,included_in_delivery,notes
+3D_geometry_product,77 procedural mesh objects + 1 procedural LCD/标识 curve;自研原创体重秤分解模型,原创程序化；无外部资产,团队原创，随本单交付,包含,非客户CAD/非品牌实际产品测绘；对象逐件独立命名
+materials,23 Blender procedural PBR materials,原创节点,团队原创，随本单交付,包含,Principled BSDF为主，无贴图图像
+technical_rigid_proxy,5 hidden mesh proxies (地面+4角代理),原创程序化,团队原创，仅技术参考,包含于工程，不参与成片成像,非结构FEM/非计量模型
+studio_camera_lights,无缝影棚地面、1相机、5灯,原创程序化,团队原创，随工程交付,包含,无HDRI
+textures_HDRIs_fonts_in_project,无,不适用,不适用,未使用,工程0个image datablock、0个外部库；LCD由曲线几何塑造
+audio_voice_music,无,不适用,不适用,不包含,成片静音；无独立音轨；06_audio按提案留空
+third_party_assets_or_paid_addons,无,不适用,不适用,未使用,仅用Blender 5.3.0自带能力及本地环境工具
+software_tool,Blender 5.3.0; FFmpeg 9.0.2用于编码/核验,官方发布的开源软件,工具软件本身不随包再分发；许可归其项目,未打包软件二进制,工具不改变原创输出的权属
