@@ -1,0 +1,844 @@
+{
+  "order_id": 5656,
+  "bid_id": 73357,
+  "engine": "Blender Bullet rigid body",
+  "frame_start": 252,
+  "frame_end": 288,
+  "proxy_initial_clearance_m": 0.05,
+  "time_scale": 0.15,
+  "restitution": 0.62,
+  "settled_reference_mean_z_m": 0.0075,
+  "start_reference_mean_z_m": 0.057500001043081284,
+  "note": "Rotation drive attenuated mean proxy tilt; rest COM is box half-height HZ; sub-0.5mm post-rebound contact residual latched to rest. A contact-safety guard adds only the non-negative lift measured from evaluated rubber-foot vertices so no foot vertex lies below the visible floor plane; see contact_safety_lift_m per frame.",
+  "settle_deadband_normalized": 0.01,
+  "visible_floor_top_z_m": -5e-05,
+  "visible_rest_root_z_m": -5e-05,
+  "contact_guard_max_lift_m": 0.00022022557333111763,
+  "contact_guard_frames": [
+    270,
+    271,
+    272,
+    273,
+    274,
+    275,
+    276,
+    277
+  ],
+  "v2_rework": "20261219_5656_rework_v2",
+  "samples": [
+    {
+      "frame": 252,
+      "mean_proxy_z_m": 0.057500001043081284,
+      "raw_normalized_height": 1.0,
+      "clamped_normalized_height": 1.0,
+      "sampled_root_z_m": 0.075,
+      "root_z_m": 0.075,
+      "contact_safety_lift_m": 0.0,
+      "mean_proxy_euler_rad": {
+        "rx": 0.022951080463826656,
+        "ry": -0.010035643237642944,
+        "rz": 0.0004363323678262532
+      },
+      "root_rotation_euler_rad": [
+        0.004590216092765331,
+        -0.002007128647528589,
+        5.235988413915038e-05
+      ],
+      "sampled_tilt_lowest_foot_z_m_before_guard": 0.07422977685928345,
+      "lowest_foot_world_z_m_after_guard": 0.07422977685928345,
+      "contact_clearance_m_after_guard": 0.07427977685928344
+    },
+    {
+      "frame": 253,
+      "mean_proxy_z_m": 0.05730521306395531,
+      "raw_normalized_height": 0.9961042404987523,
+      "clamped_normalized_height": 0.9961042404987523,
+      "sampled_root_z_m": 0.07470762324943137,
+      "root_z_m": 0.07470762324943137,
+      "contact_safety_lift_m": 0.0,
+      "mean_proxy_euler_rad": {
+        "rx": 0.022951082326471806,
+        "ry": -0.010035644983872771,
+        "rz": 0.0004363325424492359
+      },
+      "root_rotation_euler_rad": [
+        0.0045902164652943615,
+        -0.0020071289967745543,
+        5.235990509390831e-05
+      ],
+      "sampled_tilt_lowest_foot_z_m_before_guard": 0.07393739372491837,
+      "lowest_foot_world_z_m_after_guard": 0.07393739372491837,
+      "contact_clearance_m_after_guard": 0.07398739372491836
+    },
+    {
+      "frame": 254,
+      "mean_proxy_z_m": 0.056727271527051926,
+      "raw_normalized_height": 0.9845454100018207,
+      "clamped_normalized_height": 0.9845454100018207,
+      "sampled_root_z_m": 0.07384013302063665,
+      "root_z_m": 0.07384013302063665,
+      "contact_safety_lift_m": 0.0,
+      "mean_proxy_euler_rad": {
+        "rx": 0.022951082326471806,
+        "ry": -0.010035644983872771,
+        "rz": 0.0004363325424492359
+      },
+      "root_rotation_euler_rad": [
+        0.0045902164652943615,
+        -0.0020071289967745543,
+        5.235990509390831e-05
+      ],
+      "sampled_tilt_lowest_foot_z_m_before_guard": 0.07306990772485733,
+      "lowest_foot_world_z_m_after_guard": 0.07306990772485733,
+      "contact_clearance_m_after_guard": 0.07311990772485732
+    },
+    {
+      "frame": 255,
+      "mean_proxy_z_m": 0.05576622486114502,
+      "raw_normalized_height": 0.9653244770846625,
+      "clamped_normalized_height": 0.9653244770846625,
+      "sampled_root_z_m": 0.07239760200520393,
+      "root_z_m": 0.07239760200520393,
+      "contact_safety_lift_m": 0.0,
+      "mean_proxy_euler_rad": {
+        "rx": 0.022951082326471806,
+        "ry": -0.010035644983872771,
+        "rz": 0.0004363325424492359
+      },
+      "root_rotation_euler_rad": [
+        0.0045902164652943615,
+        -0.0020071289967745543,
+        5.235990509390831e-05
+      ],
+      "sampled_tilt_lowest_foot_z_m_before_guard": 0.07162737846374512,
+      "lowest_foot_world_z_m_after_guard": 0.07162737846374512,
+      "contact_clearance_m_after_guard": 0.07167737846374511
+    },
+    {
+      "frame": 256,
+      "mean_proxy_z_m": 0.05442211776971817,
+      "raw_normalized_height": 0.9384423358169307,
+      "clamped_normalized_height": 0.9384423358169307,
+      "sampled_root_z_m": 0.07038009730306065,
+      "root_z_m": 0.07038009730306065,
+      "contact_safety_lift_m": 0.0,
+      "mean_proxy_euler_rad": {
+        "rx": 0.022951082326471806,
+        "ry": -0.010035644983872771,
+        "rz": 0.0004363325424492359
+      },
+      "root_rotation_euler_rad": [
+        0.0045902164652943615,
+        -0.0020071289967745543,
+        5.235990509390831e-05
+      ],
+      "sampled_tilt_lowest_foot_z_m_before_guard": 0.0696098729968071,
+      "lowest_foot_world_z_m_after_guard": 0.0696098729968071,
+      "contact_clearance_m_after_guard": 0.06965987299680709
+    },
+    {
+      "frame": 257,
+      "mean_proxy_z_m": 0.052695002406835556,
+      "raw_normalized_height": 0.9039000292798871,
+      "clamped_normalized_height": 0.9039000292798871,
+      "sampled_root_z_m": 0.06778769719745553,
+      "root_z_m": 0.06778769719745553,
+      "contact_safety_lift_m": 0.0,
+      "mean_proxy_euler_rad": {
+        "rx": 0.022951082326471806,
+        "ry": -0.010035644983872771,
+        "rz": 0.0004363325424492359
+      },
+      "root_rotation_euler_rad": [
+        0.0045902164652943615,
+        -0.0020071289967745543,
+        5.235990509390831e-05
+      ],
+      "sampled_tilt_lowest_foot_z_m_before_guard": 0.06701747328042984,
+      "lowest_foot_world_z_m_after_guard": 0.06701747328042984,
+      "contact_clearance_m_after_guard": 0.06706747328042983
+    },
+    {
+      "frame": 258,
+      "mean_proxy_z_m": 0.05058492347598076,
+      "raw_normalized_height": 0.8616984515431846,
+      "clamped_normalized_height": 0.8616984515431846,
+      "sampled_root_z_m": 0.064620468788316,
+      "root_z_m": 0.064620468788316,
+      "contact_safety_lift_m": 0.0,
+      "mean_proxy_euler_rad": {
+        "rx": 0.022951082326471806,
+        "ry": -0.010035644983872771,
+        "rz": 0.0004363325424492359
+      },
+      "root_rotation_euler_rad": [
+        0.0045902164652943615,
+        -0.0020071289967745543,
+        5.235990509390831e-05
+      ],
+      "sampled_tilt_lowest_foot_z_m_before_guard": 0.06385024636983871,
+      "lowest_foot_world_z_m_after_guard": 0.06385024636983871,
+      "contact_clearance_m_after_guard": 0.06390024636983871
+    },
+    {
+      "frame": 259,
+      "mean_proxy_z_m": 0.04809193313121796,
+      "raw_normalized_height": 0.8118386456880852,
+      "clamped_normalized_height": 0.8118386456880852,
+      "sampled_root_z_m": 0.060878490358890786,
+      "root_z_m": 0.060878490358890786,
+      "contact_safety_lift_m": 0.0,
+      "mean_proxy_euler_rad": {
+        "rx": 0.022951082326471806,
+        "ry": -0.010035644983872771,
+        "rz": 0.0004363325424492359
+      },
+      "root_rotation_euler_rad": [
+        0.0045902164652943615,
+        -0.0020071289967745543,
+        5.235990509390831e-05
+      ],
+      "sampled_tilt_lowest_foot_z_m_before_guard": 0.06010826677083969,
+      "lowest_foot_world_z_m_after_guard": 0.06010826677083969,
+      "contact_clearance_m_after_guard": 0.06015826677083969
+    },
+    {
+      "frame": 260,
+      "mean_proxy_z_m": 0.04521607980132103,
+      "raw_normalized_height": 0.7543215802900461,
+      "clamped_normalized_height": 0.7543215802900461,
+      "sampled_root_z_m": 0.056561834600767955,
+      "root_z_m": 0.056561834600767955,
+      "contact_safety_lift_m": 0.0,
+      "mean_proxy_euler_rad": {
+        "rx": 0.022951082326471806,
+        "ry": -0.010035644983872771,
+        "rz": 0.0004363325424492359
+      },
+      "root_rotation_euler_rad": [
+        0.0045902164652943615,
+        -0.0020071289967745543,
+        5.235990509390831e-05
+      ],
+      "sampled_tilt_lowest_foot_z_m_before_guard": 0.05579161271452904,
+      "lowest_foot_world_z_m_after_guard": 0.05579161271452904,
+      "contact_clearance_m_after_guard": 0.05584161271452904
+    },
+    {
+      "frame": 261,
+      "mean_proxy_z_m": 0.04195740818977356,
+      "raw_normalized_height": 0.6891481494187205,
+      "clamped_normalized_height": 0.6891481494187205,
+      "sampled_root_z_m": 0.051670568613874965,
+      "root_z_m": 0.051670568613874965,
+      "contact_safety_lift_m": 0.0,
+      "mean_proxy_euler_rad": {
+        "rx": 0.022951082326471806,
+        "ry": -0.010035644983872771,
+        "rz": 0.0004363325424492359
+      },
+      "root_rotation_euler_rad": [
+        0.0045902164652943615,
+        -0.0020071289967745543,
+        5.235990509390831e-05
+      ],
+      "sampled_tilt_lowest_foot_z_m_before_guard": 0.05090034753084183,
+      "lowest_foot_world_z_m_after_guard": 0.05090034753084183,
+      "contact_clearance_m_after_guard": 0.05095034753084183
+    },
+    {
+      "frame": 262,
+      "mean_proxy_z_m": 0.038315966725349426,
+      "raw_normalized_height": 0.6163193216495656,
+      "clamped_normalized_height": 0.6163193216495656,
+      "sampled_root_z_m": 0.04620476508979989,
+      "root_z_m": 0.04620476508979989,
+      "contact_safety_lift_m": 0.0,
+      "mean_proxy_euler_rad": {
+        "rx": 0.022951082326471806,
+        "ry": -0.010035644983872771,
+        "rz": 0.0004363325424492359
+      },
+      "root_rotation_euler_rad": [
+        0.0045902164652943615,
+        -0.0020071289967745543,
+        5.235990509390831e-05
+      ],
+      "sampled_tilt_lowest_foot_z_m_before_guard": 0.04543454200029373,
+      "lowest_foot_world_z_m_after_guard": 0.04543454200029373,
+      "contact_clearance_m_after_guard": 0.04548454200029373
+    },
+    {
+      "frame": 263,
+      "mean_proxy_z_m": 0.03429181128740311,
+      "raw_normalized_height": 0.5358362145696476,
+      "clamped_normalized_height": 0.5358362145696476,
+      "sampled_root_z_m": 0.040164507903452044,
+      "root_z_m": 0.040164507903452044,
+      "contact_safety_lift_m": 0.0,
+      "mean_proxy_euler_rad": {
+        "rx": 0.022951082326471806,
+        "ry": -0.010035644983872771,
+        "rz": 0.0004363325424492359
+      },
+      "root_rotation_euler_rad": [
+        0.0045902164652943615,
+        -0.0020071289967745543,
+        5.235990509390831e-05
+      ],
+      "sampled_tilt_lowest_foot_z_m_before_guard": 0.03939428552985191,
+      "lowest_foot_world_z_m_after_guard": 0.03939428552985191,
+      "contact_clearance_m_after_guard": 0.039444285529851915
+    },
+    {
+      "frame": 264,
+      "mean_proxy_z_m": 0.029884979128837585,
+      "raw_normalized_height": 0.4476995732370108,
+      "clamped_normalized_height": 0.4476995732370108,
+      "sampled_root_z_m": 0.03354985297143766,
+      "root_z_m": 0.03354985297143766,
+      "contact_safety_lift_m": 0.0,
+      "mean_proxy_euler_rad": {
+        "rx": 0.022951082326471806,
+        "ry": -0.010035644983872771,
+        "rz": 0.0004363325424492359
+      },
+      "root_rotation_euler_rad": [
+        0.0045902164652943615,
+        -0.0020071289967745543,
+        5.235990509390831e-05
+      ],
+      "sampled_tilt_lowest_foot_z_m_before_guard": 0.03277963027358055,
+      "lowest_foot_world_z_m_after_guard": 0.03277963027358055,
+      "contact_clearance_m_after_guard": 0.03282963027358055
+    },
+    {
+      "frame": 265,
+      "mean_proxy_z_m": 0.02509552612900734,
+      "raw_normalized_height": 0.35191051523872136,
+      "clamped_normalized_height": 0.35191051523872136,
+      "sampled_root_z_m": 0.026360884168666034,
+      "root_z_m": 0.026360884168666034,
+      "contact_safety_lift_m": 0.0,
+      "mean_proxy_euler_rad": {
+        "rx": 0.022951082326471806,
+        "ry": -0.010035644983872771,
+        "rz": 0.0004363325424492359
+      },
+      "root_rotation_euler_rad": [
+        0.0045902164652943615,
+        -0.0020071289967745543,
+        5.235990509390831e-05
+      ],
+      "sampled_tilt_lowest_foot_z_m_before_guard": 0.02559066377580166,
+      "lowest_foot_world_z_m_after_guard": 0.02559066377580166,
+      "contact_clearance_m_after_guard": 0.02564066377580166
+    },
+    {
+      "frame": 266,
+      "mean_proxy_z_m": 0.01992349699139595,
+      "raw_normalized_height": 0.24846993464443223,
+      "clamped_normalized_height": 0.24846993464443223,
+      "sampled_root_z_m": 0.018597668595064634,
+      "root_z_m": 0.018597668595064634,
+      "contact_safety_lift_m": 0.0,
+      "mean_proxy_euler_rad": {
+        "rx": 0.022951082326471806,
+        "ry": -0.010035644983872771,
+        "rz": 0.0004363325424492359
+      },
+      "root_rotation_euler_rad": [
+        0.0045902164652943615,
+        -0.0020071289967745543,
+        5.235990509390831e-05
+      ],
+      "sampled_tilt_lowest_foot_z_m_before_guard": 0.01782744936645031,
+      "lowest_foot_world_z_m_after_guard": 0.01782744936645031,
+      "contact_clearance_m_after_guard": 0.01787744936645031
+    },
+    {
+      "frame": 267,
+      "mean_proxy_z_m": 0.014368942938745022,
+      "raw_normalized_height": 0.13737885590895418,
+      "clamped_normalized_height": 0.13737885590895418,
+      "sampled_root_z_m": 0.01026028313596701,
+      "root_z_m": 0.01026028313596701,
+      "contact_safety_lift_m": 0.0,
+      "mean_proxy_euler_rad": {
+        "rx": 0.022951082326471806,
+        "ry": -0.010035644983872771,
+        "rz": 0.0004363325424492359
+      },
+      "root_rotation_euler_rad": [
+        0.0045902164652943615,
+        -0.0020071289967745543,
+        5.235990509390831e-05
+      ],
+      "sampled_tilt_lowest_foot_z_m_before_guard": 0.009490061551332474,
+      "lowest_foot_world_z_m_after_guard": 0.009490061551332474,
+      "contact_clearance_m_after_guard": 0.009540061551332473
+    },
+    {
+      "frame": 268,
+      "mean_proxy_z_m": 0.008431910537183285,
+      "raw_normalized_height": 0.01863821035484233,
+      "clamped_normalized_height": 0.01863821035484233,
+      "sampled_root_z_m": 0.001348797687130917,
+      "root_z_m": 0.001348797687130917,
+      "contact_safety_lift_m": 0.0,
+      "mean_proxy_euler_rad": {
+        "rx": 0.022951082326471806,
+        "ry": -0.010035644983872771,
+        "rz": 0.0004363325424492359
+      },
+      "root_rotation_euler_rad": [
+        0.0045902164652943615,
+        -0.0020071289967745543,
+        5.235990509390831e-05
+      ],
+      "sampled_tilt_lowest_foot_z_m_before_guard": 0.0005785771645605564,
+      "lowest_foot_world_z_m_after_guard": 0.0005785771645605564,
+      "contact_clearance_m_after_guard": 0.0006285771645605564
+    },
+    {
+      "frame": 269,
+      "mean_proxy_z_m": 0.008389589609578252,
+      "raw_normalized_height": 0.01779179182039934,
+      "clamped_normalized_height": 0.01779179182039934,
+      "sampled_root_z_m": 0.0012852739761209705,
+      "root_z_m": 0.0012852739761209705,
+      "contact_safety_lift_m": 0.0,
+      "mean_proxy_euler_rad": {
+        "rx": 0.05115173850208521,
+        "ry": 0.0017604849708732218,
+        "rz": -0.006766434176824987
+      },
+      "root_rotation_euler_rad": [
+        0.010230347700417043,
+        0.0003520969941746444,
+        -0.0008119721012189983
+      ],
+      "sampled_tilt_lowest_foot_z_m_before_guard": 1.2871038052253425e-05,
+      "lowest_foot_world_z_m_after_guard": 1.2871038052253425e-05,
+      "contact_clearance_m_after_guard": 6.287103805225342e-05
+    },
+    {
+      "frame": 270,
+      "mean_proxy_z_m": 0.00917306262999773,
+      "raw_normalized_height": 0.0334612519018985,
+      "clamped_normalized_height": 0.0334612519018985,
+      "sampled_root_z_m": 0.0024612669552374817,
+      "root_z_m": 0.002516654020797107,
+      "contact_safety_lift_m": 5.538706555962562e-05,
+      "mean_proxy_euler_rad": {
+        "rx": 0.10433521494269371,
+        "ry": 0.002218156086541967,
+        "rz": -0.009069247636944056
+      },
+      "root_rotation_euler_rad": [
+        0.020867042988538743,
+        0.0004436312173083934,
+        -0.0010883097164332866
+      ],
+      "sampled_tilt_lowest_foot_z_m_before_guard": -0.00010538706555962563,
+      "lowest_foot_world_z_m_after_guard": -4.999944940209389e-05,
+      "contact_clearance_m_after_guard": 5.50597906115067e-10
+    },
+    {
+      "frame": 271,
+      "mean_proxy_z_m": 0.009677133290097117,
+      "raw_normalized_height": 0.04354266489357158,
+      "clamped_normalized_height": 0.04354266489357158,
+      "sampled_root_z_m": 0.0032178770002625466,
+      "root_z_m": 0.003367075926828715,
+      "contact_safety_lift_m": 0.00014919892656616867,
+      "mean_proxy_euler_rad": {
+        "rx": 0.14095423743128777,
+        "ry": 0.0005829816220355166,
+        "rz": -0.008701637387275696
+      },
+      "root_rotation_euler_rad": [
+        0.028190847486257553,
+        0.00011659632440710333,
+        -0.0010441964864730834
+      ],
+      "sampled_tilt_lowest_foot_z_m_before_guard": -0.00019919892656616867,
+      "lowest_foot_world_z_m_after_guard": -5.000011879019439e-05,
+      "contact_clearance_m_after_guard": -1.187901943898082e-10
+    },
+    {
+      "frame": 272,
+      "mean_proxy_z_m": 0.009917776333168149,
+      "raw_normalized_height": 0.04835552565458811,
+      "clamped_normalized_height": 0.04835552565458811,
+      "sampled_root_z_m": 0.003579082200376837,
+      "root_z_m": 0.0037860790350274726,
+      "contact_safety_lift_m": 0.00020699683465063572,
+      "mean_proxy_euler_rad": {
+        "rx": 0.15880699455738068,
+        "ry": 3.087092477205289e-07,
+        "rz": -0.005522013641893864
+      },
+      "root_rotation_euler_rad": [
+        0.031761398911476134,
+        6.174184954410578e-08,
+        -0.0006626416370272636
+      ],
+      "sampled_tilt_lowest_foot_z_m_before_guard": -0.0002569968346506357,
+      "lowest_foot_world_z_m_after_guard": -4.999968223273754e-05,
+      "contact_clearance_m_after_guard": 3.1776726246119736e-10
+    },
+    {
+      "frame": 273,
+      "mean_proxy_z_m": 0.009904152480885386,
+      "raw_normalized_height": 0.04808304861461717,
+      "clamped_normalized_height": 0.04808304861461717,
+      "sampled_root_z_m": 0.0035586327985270183,
+      "root_z_m": 0.003778858371858136,
+      "contact_safety_lift_m": 0.00022022557333111763,
+      "mean_proxy_euler_rad": {
+        "rx": 0.15850823000073433,
+        "ry": 1.20883605347899e-08,
+        "rz": -0.0007750308141112328
+      },
+      "root_rotation_euler_rad": [
+        0.03170164600014687,
+        2.41767210695798e-09,
+        -9.300369769334792e-05
+      ],
+      "sampled_tilt_lowest_foot_z_m_before_guard": -0.00027022557333111763,
+      "lowest_foot_world_z_m_after_guard": -4.999944940209389e-05,
+      "contact_clearance_m_after_guard": 5.50597906115067e-10
+    },
+    {
+      "frame": 274,
+      "mean_proxy_z_m": 0.009641429409384727,
+      "raw_normalized_height": 0.0428285872942206,
+      "clamped_normalized_height": 0.0428285872942206,
+      "sampled_root_z_m": 0.0031642854764312557,
+      "root_z_m": 0.0033625299452524683,
+      "contact_safety_lift_m": 0.00019824446882121265,
+      "mean_proxy_euler_rad": {
+        "rx": 0.14126809127628803,
+        "ry": 1.0198358046942246e-08,
+        "rz": 0.003506898880004883
+      },
+      "root_rotation_euler_rad": [
+        0.028253618255257608,
+        2.0396716093884494e-09,
+        0.0004208278656005859
+      ],
+      "sampled_tilt_lowest_foot_z_m_before_guard": -0.00024824446882121265,
+      "lowest_foot_world_z_m_after_guard": -5.0000351620838046e-05,
+      "contact_clearance_m_after_guard": -3.5162083804367783e-10
+    },
+    {
+      "frame": 275,
+      "mean_proxy_z_m": 0.00912888697348535,
+      "raw_normalized_height": 0.032577738790082425,
+      "clamped_normalized_height": 0.032577738790082425,
+      "sampled_root_z_m": 0.0023949592961956855,
+      "root_z_m": 0.002547249369698494,
+      "contact_safety_lift_m": 0.00015229007350280881,
+      "mean_proxy_euler_rad": {
+        "rx": 0.10751159891515272,
+        "ry": 4.818652247218225e-07,
+        "rz": 0.006713717244565487
+      },
+      "root_rotation_euler_rad": [
+        0.021502319783030546,
+        9.63730449443645e-08,
+        0.0008056460693478584
+      ],
+      "sampled_tilt_lowest_foot_z_m_before_guard": -0.0002022900735028088,
+      "lowest_foot_world_z_m_after_guard": -4.9999740440398455e-05,
+      "contact_clearance_m_after_guard": 2.5955960154772995e-10
+    },
+    {
+      "frame": 276,
+      "mean_proxy_z_m": 0.008908544201403856,
+      "raw_normalized_height": 0.028170883440386707,
+      "clamped_normalized_height": 0.028170883440386707,
+      "sampled_root_z_m": 0.002064224802201022,
+      "root_z_m": 0.0021659854455491198,
+      "contact_safety_lift_m": 0.0001017606433480978,
+      "mean_proxy_euler_rad": {
+        "rx": 0.09172780183143914,
+        "ry": 2.376991098396175e-08,
+        "rz": 0.011026575230062008
+      },
+      "root_rotation_euler_rad": [
+        0.018345560366287827,
+        4.753982196792351e-09,
+        0.0013231890276074409
+      ],
+      "sampled_tilt_lowest_foot_z_m_before_guard": -0.0001517606433480978,
+      "lowest_foot_world_z_m_after_guard": -5.000014789402485e-05,
+      "contact_clearance_m_after_guard": -1.478940248465419e-10
+    },
+    {
+      "frame": 277,
+      "mean_proxy_z_m": 0.008549828664399683,
+      "raw_normalized_height": 0.020996572849971033,
+      "clamped_normalized_height": 0.020996572849971033,
+      "sampled_root_z_m": 0.0015257927923903259,
+      "root_z_m": 0.0015756615097608808,
+      "contact_safety_lift_m": 4.98687173705548e-05,
+      "mean_proxy_euler_rad": {
+        "rx": 0.06729037454351783,
+        "ry": 3.397277383021535e-08,
+        "rz": 0.01560842152684927
+      },
+      "root_rotation_euler_rad": [
+        0.013458074908703566,
+        6.7945547660430705e-09,
+        0.0018730105832219122
+      ],
+      "sampled_tilt_lowest_foot_z_m_before_guard": -9.98687173705548e-05,
+      "lowest_foot_world_z_m_after_guard": -5.000011879019439e-05,
+      "contact_clearance_m_after_guard": -1.187901943898082e-10
+    },
+    {
+      "frame": 278,
+      "mean_proxy_z_m": 0.007939727394841611,
+      "raw_normalized_height": 0.00879454771336367,
+      "clamped_normalized_height": 0.0,
+      "sampled_root_z_m": -5e-05,
+      "root_z_m": -5e-05,
+      "contact_safety_lift_m": 0.0,
+      "mean_proxy_euler_rad": {
+        "rx": 0.027740562218241394,
+        "ry": 4.527990138392113e-08,
+        "rz": 0.020466312766075134
+      },
+      "root_rotation_euler_rad": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sampled_tilt_lowest_foot_z_m_before_guard": -4.9999915063381195e-05,
+      "lowest_foot_world_z_m_after_guard": -4.9999915063381195e-05,
+      "contact_clearance_m_after_guard": 8.493661880732773e-11
+    },
+    {
+      "frame": 279,
+      "mean_proxy_z_m": 0.0076122424798086286,
+      "raw_normalized_height": 0.002244849549341366,
+      "clamped_normalized_height": 0.0,
+      "sampled_root_z_m": -5e-05,
+      "root_z_m": -5e-05,
+      "contact_safety_lift_m": 0.0,
+      "mean_proxy_euler_rad": {
+        "rx": 0.007038531440230167,
+        "ry": -1.8229692326163244e-08,
+        "rz": 0.02516653947532177
+      },
+      "root_rotation_euler_rad": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sampled_tilt_lowest_foot_z_m_before_guard": -4.9999915063381195e-05,
+      "lowest_foot_world_z_m_after_guard": -4.9999915063381195e-05,
+      "contact_clearance_m_after_guard": 8.493661880732773e-11
+    },
+    {
+      "frame": 280,
+      "mean_proxy_z_m": 0.007783799432218075,
+      "raw_normalized_height": 0.005675988525951153,
+      "clamped_normalized_height": 0.0,
+      "sampled_root_z_m": -5e-05,
+      "root_z_m": -5e-05,
+      "contact_safety_lift_m": 0.0,
+      "mean_proxy_euler_rad": {
+        "rx": 0.017897660844028034,
+        "ry": 1.878507261765004e-08,
+        "rz": 0.02871166542172432
+      },
+      "root_rotation_euler_rad": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sampled_tilt_lowest_foot_z_m_before_guard": -4.9999915063381195e-05,
+      "lowest_foot_world_z_m_after_guard": -4.9999915063381195e-05,
+      "contact_clearance_m_after_guard": 8.493661880732773e-11
+    },
+    {
+      "frame": 281,
+      "mean_proxy_z_m": 0.00781796663068235,
+      "raw_normalized_height": 0.006359332480980976,
+      "clamped_normalized_height": 0.0,
+      "sampled_root_z_m": -5e-05,
+      "root_z_m": -5e-05,
+      "contact_safety_lift_m": 0.0,
+      "mean_proxy_euler_rad": {
+        "rx": 0.020090524107217827,
+        "ry": 6.665808690520985e-10,
+        "rz": 0.03051372617483139
+      },
+      "root_rotation_euler_rad": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sampled_tilt_lowest_foot_z_m_before_guard": -4.9999915063381195e-05,
+      "lowest_foot_world_z_m_after_guard": -4.9999915063381195e-05,
+      "contact_clearance_m_after_guard": 8.493661880732773e-11
+    },
+    {
+      "frame": 282,
+      "mean_proxy_z_m": 0.0077209701994434,
+      "raw_normalized_height": 0.004419403896672054,
+      "clamped_normalized_height": 0.0,
+      "sampled_root_z_m": -5e-05,
+      "root_z_m": -5e-05,
+      "contact_safety_lift_m": 0.0,
+      "mean_proxy_euler_rad": {
+        "rx": 0.013952533947303931,
+        "ry": 2.8643760232532724e-09,
+        "rz": 0.031423717737197876
+      },
+      "root_rotation_euler_rad": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sampled_tilt_lowest_foot_z_m_before_guard": -4.9999915063381195e-05,
+      "lowest_foot_world_z_m_after_guard": -4.9999915063381195e-05,
+      "contact_clearance_m_after_guard": 8.493661880732773e-11
+    },
+    {
+      "frame": 283,
+      "mean_proxy_z_m": 0.007603901321999729,
+      "raw_normalized_height": 0.00207802639664357,
+      "clamped_normalized_height": 0.0,
+      "sampled_root_z_m": -5e-05,
+      "root_z_m": -5e-05,
+      "contact_safety_lift_m": 0.0,
+      "mean_proxy_euler_rad": {
+        "rx": 0.0065345982932202675,
+        "ry": 1.6306745264972287e-09,
+        "rz": 0.03206699341535568
+      },
+      "root_rotation_euler_rad": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sampled_tilt_lowest_foot_z_m_before_guard": -4.9999915063381195e-05,
+      "lowest_foot_world_z_m_after_guard": -4.9999915063381195e-05,
+      "contact_clearance_m_after_guard": 8.493661880732773e-11
+    },
+    {
+      "frame": 284,
+      "mean_proxy_z_m": 0.007515580509789288,
+      "raw_normalized_height": 0.0003116101892850713,
+      "clamped_normalized_height": 0.0,
+      "sampled_root_z_m": -5e-05,
+      "root_z_m": -5e-05,
+      "contact_safety_lift_m": 0.0,
+      "mean_proxy_euler_rad": {
+        "rx": 0.0009746854775564187,
+        "ry": -3.5146427823612377e-10,
+        "rz": 0.0324002243578434
+      },
+      "root_rotation_euler_rad": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sampled_tilt_lowest_foot_z_m_before_guard": -4.9999915063381195e-05,
+      "lowest_foot_world_z_m_after_guard": -4.9999915063381195e-05,
+      "contact_clearance_m_after_guard": 8.493661880732773e-11
+    },
+    {
+      "frame": 285,
+      "mean_proxy_z_m": 0.007540880818851292,
+      "raw_normalized_height": 0.0008176163599690417,
+      "clamped_normalized_height": 0.0,
+      "sampled_root_z_m": -5e-05,
+      "root_z_m": -5e-05,
+      "contact_safety_lift_m": 0.0,
+      "mean_proxy_euler_rad": {
+        "rx": 0.002561255823820842,
+        "ry": 9.914941369265758e-11,
+        "rz": 0.03266289457678795
+      },
+      "root_rotation_euler_rad": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sampled_tilt_lowest_foot_z_m_before_guard": -4.9999915063381195e-05,
+      "lowest_foot_world_z_m_after_guard": -4.9999915063381195e-05,
+      "contact_clearance_m_after_guard": 8.493661880732773e-11
+    },
+    {
+      "frame": 286,
+      "mean_proxy_z_m": 0.007502957480028272,
+      "raw_normalized_height": 5.9149599331482255e-05,
+      "clamped_normalized_height": 0.0,
+      "sampled_root_z_m": -5e-05,
+      "root_z_m": -5e-05,
+      "contact_safety_lift_m": 0.0,
+      "mean_proxy_euler_rad": {
+        "rx": 0.00018487914348953716,
+        "ry": 8.610746241175311e-10,
+        "rz": 0.03300962969660759
+      },
+      "root_rotation_euler_rad": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sampled_tilt_lowest_foot_z_m_before_guard": -4.9999915063381195e-05,
+      "lowest_foot_world_z_m_after_guard": -4.9999915063381195e-05,
+      "contact_clearance_m_after_guard": 8.493661880732773e-11
+    },
+    {
+      "frame": 287,
+      "mean_proxy_z_m": 0.007499999832361937,
+      "raw_normalized_height": -3.3527611931205583e-09,
+      "clamped_normalized_height": 0.0,
+      "sampled_root_z_m": -5e-05,
+      "root_z_m": -5e-05,
+      "contact_safety_lift_m": 0.0,
+      "mean_proxy_euler_rad": {
+        "rx": 3.257242533917628e-17,
+        "ry": -4.1451116095753543e-17,
+        "rz": 0.03303784877061844
+      },
+      "root_rotation_euler_rad": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sampled_tilt_lowest_foot_z_m_before_guard": -4.9999915063381195e-05,
+      "lowest_foot_world_z_m_after_guard": -4.9999915063381195e-05,
+      "contact_clearance_m_after_guard": 8.493661880732773e-11
+    },
+    {
+      "frame": 288,
+      "mean_proxy_z_m": 0.007499999832361937,
+      "raw_normalized_height": -3.3527611931205583e-09,
+      "clamped_normalized_height": 0.0,
+      "sampled_root_z_m": -5e-05,
+      "root_z_m": -5e-05,
+      "contact_safety_lift_m": 0.0,
+      "mean_proxy_euler_rad": {
+        "rx": 2.8496618602274344e-17,
+        "ry": 6.116408368511052e-18,
+        "rz": 0.03303784877061844
+      },
+      "root_rotation_euler_rad": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sampled_tilt_lowest_foot_z_m_before_guard": -4.9999915063381195e-05,
+      "lowest_foot_world_z_m_after_guard": -4.9999915063381195e-05,
+      "contact_clearance_m_after_guard": 8.493661880732773e-11
+    }
+  ]
+}
