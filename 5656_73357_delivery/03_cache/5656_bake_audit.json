@@ -1,0 +1,66 @@
+{
+  "prebake": "D:\\deepseek\\bot\\V4.1-Flash\\20261219_5656履约_返修v2\\03_cache\\5656_rigid_prebake_v2.blend",
+  "final": "D:\\deepseek\\bot\\V4.1-Flash\\20261219_5656履约_返修v2\\03_cache\\5656_final.blend",
+  "bake_op_result": [
+    "FINISHED"
+  ],
+  "point_cache_is_baked": true,
+  "use_disk_cache": false,
+  "time_scale": 0.15,
+  "restitution": 0.62,
+  "sim_start_frame": 252,
+  "rest_reference_geometry_half_height_m": 0.0075,
+  "settle_deadband_normalized": 0.01,
+  "last8_solver_mean_z_m": 0.007587782078189775,
+  "persistence": "Blender 5.3.0 in-file point cache; verify by fresh reopen_eval audit",
+  "rigid_world": "RigidBodyWorld",
+  "rigid_collection": "09_RIGID_TWIN__technical_reference__HIDDEN_FROM_RENDER",
+  "proxies": [
+    "TWIN_LoadCell_Rigid_FL",
+    "TWIN_LoadCell_Rigid_FR",
+    "TWIN_LoadCell_Rigid_RL",
+    "TWIN_LoadCell_Rigid_RR"
+  ],
+  "mean_z_range_m": 0.05000000121071935,
+  "rest_ref_m": 0.0075,
+  "start_ref_m": 0.057500001043081284,
+  "root_z_start": 0.075,
+  "root_z_final": -5e-05,
+  "contact_safety_guard": {
+    "kind": "non-negative upward lift to keep evaluated rubber-foot vertices at or above authored floor plane",
+    "max_lift_m": 0.00022022557333111763,
+    "lifted_frames": [
+      270,
+      271,
+      272,
+      273,
+      274,
+      275,
+      276,
+      277
+    ],
+    "lift_m_by_frame": {
+      "270": 5.538706555962562e-05,
+      "271": 0.00014919892656616867,
+      "272": 0.00020699683465063572,
+      "273": 0.00022022557333111763,
+      "274": 0.00019824446882121265,
+      "275": 0.00015229007350280881,
+      "276": 0.0001017606433480978,
+      "277": 4.98687173705548e-05
+    },
+    "min_contact_clearance_after_guard_m": -3.5162083804367783e-10
+  },
+  "max_abs_mean_rx_rad": 0.15880699455738068,
+  "max_abs_mean_ry_rad": 0.010035644983872771,
+  "text_datablocks": [
+    "READ_ME__5656_origins",
+    "SOURCE__build_scale_scene.py",
+    "SOURCE__finalize_sim_and_publish.py",
+    "SOURCE__rework_v2_look.py",
+    "SOURCE__scale_anim.py",
+    "SOURCE__scale_geometry.py",
+    "SOURCE__scale_materials.py"
+  ],
+  "blender_version": "5.3.0"
+}
