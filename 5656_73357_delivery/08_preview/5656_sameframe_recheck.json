@@ -1,0 +1,21 @@
+{
+  "frame": 145,
+  "official_file": "04_render/shot_01/5656_0145.png",
+  "official_sha256": "40bab1efec46dbc132c5572827bc1638a7bdf06c144cb5ee6c5a670e07edb199",
+  "rerender_sha256": "f69dee0644e20fca290f24502454678d385397018ea576f4780268787f5a0a33",
+  "bytes_identical": false,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "samples_per_pixel": 96,
+  "engine": "Cycles GPU OptiX + OpenImageDenoise",
+  "ffmpeg_psnr_average": "115.852519",
+  "computed_psnr_db": 115.8525,
+  "max_abs_16bit_sample_diff": 1,
+  "mean_abs_16bit_sample_diff": 0.011160783,
+  "differing_16bit_samples": 69429,
+  "total_16bit_samples": 6220800,
+  "percentage_differing_samples": 1.11607832,
+  "note": "正式帧来自完整 1–288 帧渲染；复渲是同一最终工程另起独立 Blender 进程仅渲染第145帧。渲染器非逐位确定，逐位哈希可能不同；按逐样本计算并给出 PSNR。"
+}
